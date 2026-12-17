@@ -127,7 +127,7 @@ AI assistants answer "best dentist in Dehradun" mostly from these, so they matte
 - [ ] **P1 Clinic:** **Bing Places for Business**: import from Google Business Profile. (ChatGPT search relies heavily on Bing.)
 - [ ] **P1 Clinic:** **Apple Business Connect**: for Apple Maps and Siri.
 - [ ] **P2 Clinic:** Lybrate, Sulekha, Credihealth, Clinicspots, Healthgrades-style Indian directories, IndiaMART (skip if not relevant), Facebook page, Instagram (exists), YouTube channel, LinkedIn page.
-- [ ] **P2 Clinic:** The same name, address and phone, character for character, on every listing. Pick one written form of the address and use it everywhere. The site itself uses at least 6 variants (for example "2, GMS Rd" and "2 GMS Road"); see task F.
+- [ ] **P2 Clinic:** *(Website side done: every full address on the site now reads "Haripuram Colony, 2, GMS Rd, Engineers Enclave, Kanwali, Dehradun, Uttarakhand 248171", and the postcode was corrected from 248001.)* The same name, address and phone, character for character, on every listing. Pick one written form of the address and use it everywhere. The site itself uses at least 6 variants (for example "2, GMS Rd" and "2 GMS Road"); see task F.
 - [ ] **P2 Clinic:** Search for old or duplicate listings (old phone numbers, old addresses, misspellings) and correct or merge them.
 - [ ] **P1 Web:** Add every claimed profile URL to `sameAs` in the homepage and team-page structured data (today only Instagram is listed).
 

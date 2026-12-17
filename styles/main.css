@@ -3403,89 +3403,8 @@ html.lenis, html.lenis body {
 }
 
 /* ─────────────────────────────────────────────────────────────────────────
-   FINE POLISH LAYER: PRELOADER, PROGRESS BAR, SWEEP HOVER & FOCUS OUTLINES
+   FINE POLISH LAYER: PROGRESS BAR, SWEEP HOVER & FOCUS OUTLINES
    ───────────────────────────────────────────────────────────────────────── */
-
-/* 1. Page Preloader Overlay */
-/* Failsafe: if the scripts that lift the preloader never run (blocked,
-   slow or failed), fade it out on its own after 4s. The GSAP timeline
-   normally removes it well before then. */
-.preloader {
-    animation: preloaderFailsafe 0.4s ease 4s forwards;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: var(--bg);
-    z-index: 10000;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-}
-
-.preloader-content {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 1.5rem;
-    text-align: center;
-}
-
-/* the logo mark wipes up into view while the page loads */
-.preloader-mark {
-    width: 72px;
-    height: 72px;
-    object-fit: contain;
-    clip-path: inset(100% 0 0 0);
-    animation: revealMark 1.2s cubic-bezier(0.4, 0, 0.2, 1) forwards;
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .preloader-mark {
-        clip-path: none;
-        animation: none;
-    }
-}
-
-.preloader-wordmark {
-    font-family: var(--font-display);
-    font-size: var(--step-1);
-    color: var(--brand);
-    letter-spacing: 0.05em;
-    opacity: 0;
-    transform: translateY(10px);
-    animation: fadeInUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) 0.3s forwards;
-}
-
-.preloader-counter {
-    font-family: var(--font-body);
-    font-size: var(--step-0);
-    color: var(--ink-soft);
-    font-weight: 500;
-}
-
-@keyframes preloaderFailsafe {
-    to {
-        opacity: 0;
-        visibility: hidden;
-        pointer-events: none;
-    }
-}
-
-@keyframes revealMark {
-    to {
-        clip-path: inset(0 0 0 0);
-    }
-}
-
-@keyframes fadeInUp {
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
 
 
 
@@ -3497,7 +3416,7 @@ html.lenis, html.lenis body {
     width: 100%;
     height: 3px;
     background: transparent;
-    z-index: 10005; /* Above header and preloader */
+    z-index: 10005; /* Above header */
     pointer-events: none;
 }
 

@@ -1,8 +1,8 @@
 /* ============================================================
    VDC CINEMATIC HERO ENGINE
    Particle tooth ⇄ implant, scroll-driven 3-act story.
-   Plays its grand entrance after the site preloader curtain
-   lifts. Relies on gsap + ScrollTrigger + THREE (all deferred
+   Plays its grand entrance once the page has loaded.
+   Relies on gsap + ScrollTrigger + THREE (all deferred
    before this file) and coexists with Lenis via app.js sync.
    ============================================================ */
 (function(){
@@ -414,7 +414,7 @@
   }
 
   /* =====================================================
-     4. GRAND ENTRANCE — after the site preloader lifts
+     4. GRAND ENTRANCE — once the page has loaded
      ===================================================== */
   // split act-1 headline into words for the cascade
   const lines=[...hero.querySelectorAll(".vdc-act-1 .vdc-hin")];
@@ -470,7 +470,7 @@
     if(prefersReduced){ tl.progress(1); state.spawn=1; chromeLive=true; }
   }
 
-  // wait for the site preloader curtain to finish, with a fallback
+  // start after load (or after a legacy preloader lifts, if one is present)
   const pre=document.getElementById("preloader");
   let started=false;
   function startOnce(){ if(started) return; started=true; entrance(); }

@@ -8,7 +8,7 @@ description: Standard Operating Procedure for creating localized, SEO-optimized 
 - **Clinic Name:** Vital Dental Care and Implant Center
 - **Lead Dentist:** Dr. Pragati Singh
 - **Target Location:** Dehradun (Specific areas: Kanwali, GMS Road, Engineers Enclave, Haripuram Colony)
-- **Address:** Haripuram Colony, 2, GMS Rd, Engineers Enclave, Kanwali, Dehradun, Uttarakhand 248001
+- **Address:** Haripuram Colony, 2, GMS Rd, Engineers Enclave, Kanwali, Dehradun, Uttarakhand 248171
 - **Contact:** +91 92868 98353
 - **Brand Tone:** Empathetic, simple, precise, highly informative, and reassuring. Focus heavily on "painless" treatments, "hygiene," and "advanced technology."
 
