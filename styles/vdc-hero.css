@@ -146,6 +146,12 @@
   font-size:10px; font-weight:700; letter-spacing:.34em; text-transform:uppercase;
   color:var(--brand); margin-bottom:34px;
 }
+/* the eyebrow sits inside the H1 on the homepage: keep it in the sans face */
+.vdc-h1 .vdc-eyebrow{ font-family:var(--vdc-sans); line-height:16px; }
+@media (max-width:480px){
+  .vdc-h1 .vdc-eyebrow{ letter-spacing:.2em; gap:10px; }
+  .vdc-h1 .vdc-eyebrow::before{ width:24px; }
+}
 .vdc-eyebrow::before{ content:""; width:44px; height:1px; background:var(--accent); flex:none; }
 
 .vdc-h1{

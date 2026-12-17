@@ -15,6 +15,9 @@ function initAnimations() {
 
     // ── Fallback: show everything if JS/GSAP fails ──────────────────────
     const revealAll = () => {
+        // Never leave the full-screen preloader covering the page.
+        const pre = document.getElementById('preloader');
+        if (pre) pre.style.display = 'none';
         document.querySelectorAll(
             '[data-reveal], .fade-in, .fade-up, .split-text, .service-card, .testimonial-card, ' +
             '.blog-card, .detail-card, .about-image img, .article-content img, .h1-line, ' +

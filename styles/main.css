@@ -3400,7 +3400,11 @@ html.lenis, html.lenis body {
    ───────────────────────────────────────────────────────────────────────── */
 
 /* 1. Page Preloader Overlay */
+/* Failsafe: if the scripts that lift the preloader never run (blocked,
+   slow or failed), fade it out on its own after 4s. The GSAP timeline
+   normally removes it well before then. */
 .preloader {
+    animation: preloaderFailsafe 0.4s ease 4s forwards;
     position: fixed;
     top: 0;
     left: 0;
@@ -3453,6 +3457,14 @@ html.lenis, html.lenis body {
     font-size: var(--step-0);
     color: var(--ink-soft);
     font-weight: 500;
+}
+
+@keyframes preloaderFailsafe {
+    to {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+    }
 }
 
 @keyframes revealMark {
