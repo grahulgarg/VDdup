@@ -22,7 +22,13 @@
 
   function init(hero){
   gsap.registerPlugin(ScrollTrigger);
-  hero.classList.add("vdc-prestate");
+  // The inline script in index.html hides the hero copy (vdc-prestate) and,
+  // if this file has not started within 1.2s, shows it statically instead
+  // (vdc-static). In that case the copy stays put and only the particles
+  // and frame animate, so slow phones see the headline without waiting.
+  hero.dataset.ready="1";
+  const lateStart=hero.classList.contains("vdc-static");
+  if(!lateStart) hero.classList.add("vdc-prestate");
 
   const prefersReduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const isTouch=("ontouchstart" in window)&&window.innerWidth<1024;
@@ -297,7 +303,7 @@
   let act3Live=false;
 
   const narrow=window.innerWidth<=860;
-  gsap.set([act1,act2,act3],{yPercent:narrow?0:-50});
+  gsap.set([act1,act2,act3],{y:0,yPercent:narrow?0:-50});
 
   function applyStory(v){
     const o1=1-rng(v,0.13,0.25);
@@ -350,6 +356,10 @@
     start:"top top",
     end:"+="+SCROLL_LEN,
     pin:true,
+    // Use the wrapper that is already in the HTML: letting ScrollTrigger
+    // create one would move the hero in the DOM, which browsers count as a
+    // fresh paint and which pushed the measured LCP back by seconds.
+    pinSpacer:hero.parentElement&&hero.parentElement.classList.contains("vdc-pin-spacer")?hero.parentElement:undefined,
     anticipatePin:1,
     onUpdate(self){ targetP=self.progress; }
   });
@@ -439,51 +449,46 @@
     line.innerHTML=""; line.appendChild(frag);
   });
   const wordsEls=hero.querySelectorAll(".vdc-act-1 .w");
-  gsap.set(wordsEls,{yPercent:115,rotateZ:2.5});
+  if(!lateStart){
+    gsap.set(wordsEls,{yPercent:115,rotateZ:2.5});
+    gsap.set(".vdc-act-1 .vdc-name",{opacity:1});
+  }
 
   function entrance(){
     const tl=gsap.timeline({defaults:{ease:"power3.out"}});
     tl
       .to(state,{spawn:1,duration:2.4,ease:"power2.inOut"},0)
-      .to(".vdc-ghost",{opacity:1,duration:1.6,ease:"power2.out"},0.2)
       .to(".vdc-arcs",{opacity:1,duration:1.8},0.4)
       .to(".vdc-frame .ft,.vdc-frame .fb",{scaleX:1,duration:1.3,ease:"power3.inOut"},0.3)
       .to(".vdc-frame .fl,.vdc-frame .fr",{scaleY:1,duration:1.3,ease:"power3.inOut"},0.45)
       .to(".vdc-frame b",{opacity:1,duration:0.5,stagger:0.07},1.3)
-      .to(".vdc-meta",{opacity:1,duration:0.9},0.9)
-      .to(".vdc-act-1 .vdc-eyebrow",{opacity:1,duration:0.8},1.0)
-      // the clinic name is the headline: it cascades in word by word
-      .to(wordsEls,{yPercent:0,rotateZ:0,duration:1.4,stagger:0.09,ease:"power4.out"},1.12)
-      .fromTo(".vdc-act-1 .vdc-address",{opacity:0,y:14,scale:0.96},
-              {opacity:1,y:0,scale:1,duration:0.9,ease:"back.out(1.6)"},1.72)
-      .fromTo(".vdc-act-1 .vdc-tagline",{opacity:0,y:10},{opacity:1,y:0,duration:0.9},1.95)
-      .to(".vdc-act-1 .vdc-sub",{opacity:1,duration:0.9},2.1)
-      .fromTo(".vdc-act-1 .vdc-idcard",{opacity:0,y:16},{opacity:1,y:0,duration:1.0},2.25)
-      .to(".vdc-rail",{opacity:1,duration:0.9},1.9)
-      .to(".vdc-foot",{opacity:1,duration:0.9,onComplete(){ chromeLive=true; }},2.0)
       // the gold ring blooms once over the assembled tooth
       .fromTo(teaser,{v:0},{v:1,duration:1.9,ease:"power1.inOut",
         onStart(){ teaser.active=true; },
         onUpdate(){ state.scan=teaser.v; },
         onComplete(){ teaser.active=false; if(p<0.49) state.scan=-1; }
       },2.3);
+    if(lateStart){
+      chromeLive=true;
+    }else{
+      tl
+        .to(".vdc-ghost",{opacity:1,duration:1.6,ease:"power2.out"},0.2)
+        .to(".vdc-meta",{opacity:1,duration:0.9},0.9)
+        .to(".vdc-act-1 .vdc-eyebrow",{opacity:1,duration:0.8},0.1)
+        // the clinic name is the headline: it cascades in word by word
+        .to(wordsEls,{yPercent:0,rotateZ:0,duration:1.4,stagger:0.09,ease:"power4.out"},0.15)
+        .fromTo(".vdc-act-1 .vdc-address",{opacity:0,y:14,scale:0.96},
+                {opacity:1,y:0,scale:1,duration:0.9,ease:"back.out(1.6)"},0.6)
+        .fromTo(".vdc-act-1 .vdc-tagline",{opacity:0,y:10},{opacity:1,y:0,duration:0.9},0.75)
+        .to(".vdc-act-1 .vdc-sub",{opacity:1,duration:0.9},0.85)
+        .fromTo(".vdc-act-1 .vdc-idcard",{opacity:0,y:16},{opacity:1,y:0,duration:1.0},1.0)
+        .to(".vdc-rail",{opacity:1,duration:0.9},1.9)
+        .to(".vdc-foot",{opacity:1,duration:0.9,onComplete(){ chromeLive=true; }},2.0);
+    }
     if(prefersReduced){ tl.progress(1); state.spawn=1; chromeLive=true; }
   }
 
-  // start after load (or after a legacy preloader lifts, if one is present)
-  const pre=document.getElementById("preloader");
-  let started=false;
-  function startOnce(){ if(started) return; started=true; entrance(); }
-  if(pre){
-    const obs=new MutationObserver(()=>{
-      if(pre.style.display==="none"){ obs.disconnect(); startOnce(); }
-    });
-    obs.observe(pre,{attributes:true,attributeFilter:["style"]});
-    setTimeout(startOnce,3500);            // safety net
-  }else{
-    if(document.readyState==="complete") setTimeout(startOnce,200);
-    else window.addEventListener("load",()=>setTimeout(startOnce,200));
-  }
+  requestAnimationFrame(entrance);
 
   tick();   // start the render loop last
   }

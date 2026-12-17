@@ -140,6 +140,10 @@
 }
 .vdc-act{ position:absolute; left:0; top:50%; width:100%; opacity:0; pointer-events:none; }
 .vdc-act.live{ pointer-events:auto; }
+/* The first act is visible before any script runs, so the headline paints
+   at once; on wide screens it is centred the same way vdc-hero.js does. */
+.vdc-act-1{ opacity:1; }
+@media (min-width:861px){ .vdc-act{ transform:translateY(-50%); } }
 
 .vdc-eyebrow{
   display:flex; align-items:center; gap:14px;
@@ -357,7 +361,8 @@
 /* entrance pre-states */
 .vdc-prestate .vdc-act-1 .vdc-address,
 .vdc-prestate .vdc-act-1 .vdc-tagline,
-.vdc-prestate .vdc-act-1 .vdc-idcard{ opacity:0; }
+.vdc-prestate .vdc-act-1 .vdc-idcard,
+.vdc-prestate .vdc-act-1 .vdc-name{ opacity:0; }
 
 /* keep act 1 from crowding on short viewports */
 @media (max-height:780px) and (min-width:861px){
