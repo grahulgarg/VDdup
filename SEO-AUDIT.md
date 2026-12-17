@@ -158,12 +158,12 @@ The site has no analytics code at all, and no Search Console verification file o
 - [ ] **P1:** `sameAs` (homepage and team page): add Google Maps profile, Practo, Justdial, Facebook, YouTube, LinkedIn, as each exists.
 - [ ] **P1:** `hasMap`: the full Google Maps URL instead of the `share.google` short link. *Partly done: every map link on the site and `hasMap` now use the profile link the clinic supplied (`share.google/1E5aOGVYuPMQtEQG3`, replacing an older share link), and it is in `sameAs`. The long `cid=` URL is still better when available.*
 - [x] **P1 (done):** **Author link on all 71 articles** points to `https://www.vitaldentaldoon.in/#about`. Point it to `https://www.vitaldentaldoon.in/team.html#pragati-singh` and add `"@id"` with the same value, so Google and AI systems tie every article to one recognised doctor. *Done; the team page's lead-doctor section now carries the `#pragati-singh` anchor.*
-- [ ] **P2:** Add a `WebSite` block (name "Vital Dental Care", URL) to the homepage. Google uses it for the site name shown in results.
-- [ ] **P2:** In the homepage `Dentist` block add: `employee` (both doctors, by `@id`), `availableService` or `hasOfferCatalog` listing the 8 services with links, `paymentAccepted`, `currenciesAccepted: "INR"`, `knowsLanguage` (English, Hindi), `hasMap` fixed, more `image` entries.
+- [x] **P2:** Add a `WebSite` block (name "Vital Dental Care", URL) to the homepage. Google uses it for the site name shown in results. *Done.*
+- [x] **P2:** In the homepage `Dentist` block add: `employee` (both doctors, by `@id`), `availableService` or `hasOfferCatalog` listing the 8 services with links, `paymentAccepted`, `currenciesAccepted: "INR"`, `knowsLanguage` (English, Hindi), `hasMap` fixed, more `image` entries. *Done: employees, currency and a catalogue of 10 treatments (including re-treatment and apicoectomy). Payment methods and languages still to add once confirmed.*
 - [ ] **P2:** Add `reviewedBy` (the doctor) and `lastReviewed` to the service pages' `MedicalWebPage`, and show "Medically reviewed by Dr. Pragati Singh, M.D.S. · Updated <date>" visibly on service pages and articles.
 - [ ] **P2:** Add `dateModified` that changes when an article is really updated (now it always equals `datePublished`).
 - [ ] **P2:** 11 older articles have no FAQ or breadcrumb structured data and are thinner (490–880 words): `best-dentist-dehradun`, `best-foods-for-teeth`, `clear-aligners-vs-braces`, `dental-crowns-and-bridges`, `dental-implants-cost`, `kids-dentistry`, `oral-health-tips`, `painless-root-canal`, `smile-makeover`, `teeth-whitening-guide`, `wisdom-tooth-extraction`. Bring them up to the newer articles' standard.
-- [ ] **P3:** `BreadcrumbList` on blog, gallery and careers pages; `ItemList` or `Blog` on the blog index.
+- [x] **P3:** `BreadcrumbList` on blog, gallery and careers pages; `ItemList` or `Blog` on the blog index. *Done, with the blog's 71 articles as an ItemList.*
 - [ ] **P3:** Note: Google shows FAQ rich results only for a few government and health sites, so do not expect FAQ dropdowns in Google. Keep the FAQ markup anyway: AI systems and Bing read it.
 
 ### G. On-site: content (Web, with the doctor's input)
@@ -196,18 +196,18 @@ Speed is a ranking factor and, more importantly, most visitors are on mobile dat
 - [ ] **P2:** **three.js on the homepage** (about 600 KB) for the hero effect. Load it only on desktop, or after the page is interactive, or replace it with a CSS effect on mobile.
 - [ ] **P2:** **Fonts:** 5 families load from Google Fonts (Fraunces, Herr Von Muellerhoff, Inter, Cormorant Garamond, Manrope). Cut to 2–3 and self-host the files with `font-display: swap`.
 - [ ] **P2:** **Hero image:** add `fetchpriority="high"` to the first visible image, and `srcset`/`sizes` so phones get the small file. The service-card images on the homepage are 1024 px for small cards; add `srcset`.
-- [ ] **P2:** **Social share image:** `og:image` uses WebP files. Make one 1200×630 JPG per main page (or one for the site): WhatsApp and Facebook previews are more reliable with JPG/PNG. Add `og:image:width`, `og:image:height`, `og:site_name`, and `twitter:card` = `summary_large_image` (no page has Twitter/X tags).
+- [x] **P2:** **Social share image:** `og:image` uses WebP files. Make one 1200×630 JPG per main page (or one for the site): WhatsApp and Facebook previews are more reliable with JPG/PNG. Add `og:image:width`, `og:image:height`, `og:site_name`, and `twitter:card` = `summary_large_image` (no page has Twitter/X tags). *Done: 20 JPG preview images (1200×630) in `Photos/og/`, plus the size, site-name and Twitter/X card tags on all 84 pages.*
 - [ ] **P2 (verify):** On the live site confirm: `http://` and `vitaldentaldoon.in` (without www) both redirect with one 301/308 to `https://www.vitaldentaldoon.in/`; `/services/x.html` and `/services/x` do not both return the page without a redirect; the 404 page returns status 404.
 - [ ] **P2 (verify):** Run Google PageSpeed Insights (mobile) on the homepage, one service page and one article. Targets: LCP under 2.5 s, INP under 200 ms, CLS under 0.1.
-- [ ] **P3:** Sitemap: set each page's `lastmod` to its real last change (13 pages share 2026-09-28); `changefreq` and `priority` can be removed (Google ignores them).
-- [ ] **P3:** Security headers in `vercel.json`: `Strict-Transport-Security`, `X-Content-Type-Options`, `Referrer-Policy`. A small trust and best-practice signal.
+- [x] **P3:** Sitemap: set each page's `lastmod` to its real last change (13 pages share 2026-09-28); `changefreq` and `priority` can be removed (Google ignores them). *Done; run `python3 tools/update_sitemap.py` after future changes.*
+- [x] **P3:** Security headers in `vercel.json`: `Strict-Transport-Security`, `X-Content-Type-Options`, `Referrer-Policy`. A small trust and best-practice signal. *Done.*
 - [ ] **P3:** Keep the `.html` URLs as they are. Changing URL format now would need redirects for 84 pages and would cost ranking for weeks.
 
 ### I. AI-search specifics (Web)
 
 - [x] AI crawlers are allowed: `robots.txt` allows everything, so GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot and Google-Extended can all read the site. Keep it that way.
 - [x] Content is in plain HTML, not loaded by JavaScript, so AI crawlers (which mostly don't run JavaScript) see it all.
-- [ ] **P2:** Add `/llms.txt`: a short Markdown file describing the clinic (name, address, hours, phone, doctors and credentials, services with links, price ranges) and linking to the key pages. Its effect is unproven, but it is a 30-minute job.
+- [x] **P2:** Add `/llms.txt`: a short Markdown file describing the clinic (name, address, hours, phone, doctors and credentials, services with links, price ranges) and linking to the key pages. Its effect is unproven, but it is a 30-minute job. *Done; add prices when supplied.*
 - [ ] **P2:** One consistent "fact sheet" everywhere: the same one-sentence description of the clinic, the same hours, the same address format, the same doctor credentials on the site, Google profile, Practo, Justdial, Facebook and Instagram. AI systems trust a fact when several sources agree.
 - [ ] **P2:** Make the doctor a recognisable entity: the same name format ("Dr. Pragati Singh, M.D.S. (Endodontics)") everywhere; a Practo profile; a LinkedIn profile; the team page as the single home that all `sameAs` links point to; articles linked to it (task F).
 - [ ] **P3:** Publish something others will cite: for example a yearly "Dental treatment prices in Dehradun" page, or simple local data ("what we saw in 1,000 check-ups"). Original facts earn links and AI citations.
