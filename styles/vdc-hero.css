@@ -383,3 +383,6 @@
   .vdc-doctor b{ font-size:17px; }
   .vdc-doctor span{ font-size:8.5px; letter-spacing:.14em; }
 }
+
+/* review-count link in the hero trust line */
+.vdc-trust a{ color:inherit; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px; }

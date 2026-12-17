@@ -2961,6 +2961,13 @@ html.lenis, html.lenis body {
     letter-spacing: 0.08em;
 }
 
+.stat-label a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
 /* 2. Value Marquee Band */
 .marquee-band {
     background-color: var(--brand);

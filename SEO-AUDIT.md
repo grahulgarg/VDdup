@@ -115,7 +115,7 @@ Reviews are the second-largest map-pack factor, and AI assistants quote them ("p
 - [ ] **P1 Clinic:** Ask patients to mention the treatment and area in their own words ("root canal", "implant", "Kanwali"); never write reviews for them, never pay or offer discounts for reviews (against Google policy).
 - [ ] **P1 Clinic:** Reply to every review within 48 hours, by name, without disclosing anything medical about the patient.
 - [ ] **P2 Clinic:** Collect reviews on Practo and Justdial too: AI assistants read those.
-- [ ] **P1 Web:** The homepage says "4.9★ Google Rating". Confirm it matches the profile, add the review count (for example "4.9★ from 180 Google reviews") and link it to the profile. Keep it updated.
+- [ ] **P1 Web (partly done):** *Review count (253) added and linked to the Google profile in both places; the rating itself is still inconsistent: the hero says 5.0 and the stats band says 4.9.* The homepage says "4.9★ Google Rating". Confirm it matches the profile, add the review count (for example "4.9★ from 180 Google reviews") and link it to the profile. Keep it updated.
 - [ ] **P1 Web/Clinic:** Confirm the 9 named testimonials on the homepage are real patients who agreed to be quoted. If they are Google reviews, link to them. Do **not** add review or rating structured data for your own reviews; Google ignores it for self-serving reviews and it can trigger a manual action.
 
 ### C. Listings on other sites ("citations") (verify)
@@ -156,7 +156,7 @@ The site has no analytics code at all, and no Search Console verification file o
 ### F. On-site: structured data (Web)
 
 - [ ] **P1:** `sameAs` (homepage and team page): add Google Maps profile, Practo, Justdial, Facebook, YouTube, LinkedIn, as each exists.
-- [ ] **P1:** `hasMap`: the full Google Maps URL instead of the `share.google` short link.
+- [ ] **P1:** `hasMap`: the full Google Maps URL instead of the `share.google` short link. *Partly done: every map link on the site and `hasMap` now use the profile link the clinic supplied (`share.google/1E5aOGVYuPMQtEQG3`, replacing an older share link), and it is in `sameAs`. The long `cid=` URL is still better when available.*
 - [x] **P1 (done):** **Author link on all 71 articles** points to `https://www.vitaldentaldoon.in/#about`. Point it to `https://www.vitaldentaldoon.in/team.html#pragati-singh` and add `"@id"` with the same value, so Google and AI systems tie every article to one recognised doctor. *Done; the team page's lead-doctor section now carries the `#pragati-singh` anchor.*
 - [ ] **P2:** Add a `WebSite` block (name "Vital Dental Care", URL) to the homepage. Google uses it for the site name shown in results.
 - [ ] **P2:** In the homepage `Dentist` block add: `employee` (both doctors, by `@id`), `availableService` or `hasOfferCatalog` listing the 8 services with links, `paymentAccepted`, `currenciesAccepted: "INR"`, `knowsLanguage` (English, Hindi), `hasMap` fixed, more `image` entries.
