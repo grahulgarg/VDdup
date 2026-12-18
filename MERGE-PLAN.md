@@ -2,7 +2,19 @@
 
 Not published on the website (`*.md` is excluded from deploys).
 
-## Where things stand (18 December 2026)
+## Decision (18 December 2026)
+
+The clinic asked for everything to be merged now, without waiting for Dr.
+Pragati's review. Everything was merged in one go. The only thing held back is
+the claim that a doctor reviewed the pages: the "Medically reviewed by Dr.
+Pragati Singh" lines and their structured data were removed before merging, and
+the editorial policy says pages show that line only once she has reviewed them.
+When she has read a page, run `python3 tools/mark_reviewed.py <YYYY-MM-DD> <page>`.
+
+The rest of this file is the original two-stage plan, kept for reference; the
+"after merging" checks below still apply.
+
+## Where things stood before the decision
 
 - The branch is **8 commits ahead of `main`** (150 files). `main` has not changed
   since the branch started, so it **merges cleanly**. There are no conflicts.

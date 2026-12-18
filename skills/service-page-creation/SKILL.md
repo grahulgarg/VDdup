@@ -53,7 +53,8 @@ and the `MedicalWebPage` JSON-LD carries the same date:
 "lastReviewed": "YYYY-MM-DD"
 ```
 
-Only change `lastReviewed` when she has actually reviewed the page.
+Only add or change these when she has actually reviewed the page. Use
+`python3 tools/mark_reviewed.py YYYY-MM-DD services/<page>.html` to add both.
 
 ## 4. Page structure
 

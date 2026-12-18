@@ -1,5 +1,8 @@
 # Medical review packet: batch 3 (for Dr. Pragati Singh)
 
+> **Status (18 Dec 2026):** merged and live without waiting for review, at the clinic's request. The "Medically reviewed" lines were removed before merging. When Dr. Pragati has read a page, mark it with `python3 tools/mark_reviewed.py <date> <page>`; send any corrections and they will be made on the site.
+
+
 This file is not published on the website (`*.md` is excluded from deploys).
 
 Please read each page below and reply with **OK**, or with the change you want.

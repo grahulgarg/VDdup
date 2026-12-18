@@ -38,84 +38,97 @@
     <script src="../scripts/app.js" defer></script>
     <script src="../scripts/animations.js?v=4" defer></script>
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "MedicalWebPage",
+      "name": "Advanced Periodontal Therapy and Gum Care in Dehradun",
+      "description": "Stop bleeding gums and loose teeth with expert scaling and splinting by Dr. Pragati Singh at Vital Dental Care.",
+      "url": "https://www.vitaldentaldoon.in/services/teeth-cleaning-gum-care.html"
+    },
+    {
+      "@type": "Dentist",
+      "name": "Vital Dental Care and Implant Center",
+      "image": "https://www.vitaldentaldoon.in/Photos/hero.webp",
+      "@id": "https://www.vitaldentaldoon.in/#dentist",
+      "url": "https://www.vitaldentaldoon.in/",
+      "telephone": "+91 92868 98353",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Haripuram Colony, 2, GMS Rd, Engineers Enclave, Kanwali",
+        "addressLocality": "Dehradun",
+        "addressRegion": "Uttarakhand",
+        "postalCode": "248171",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 30.307907664,
+        "longitude": 78.006083394
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
         {
-          "@type": "MedicalWebPage",
-          "name": "Advanced Periodontal Therapy and Gum Care in Dehradun",
-          "description": "Stop bleeding gums and loose teeth with expert scaling and splinting by Dr. Pragati Singh at Vital Dental Care.",
-          "url": "https://www.vitaldentaldoon.in/services/teeth-cleaning-gum-care.html",
-          "reviewedBy": {"@type": "Person", "@id": "https://www.vitaldentaldoon.in/team.html#pragati-singh", "name": "Dr. Pragati Singh"},
-          "lastReviewed": "2026-12-18"
-        },
-        {
-          "@type": "Dentist",
-          "name": "Vital Dental Care and Implant Center",
-          "image": "https://www.vitaldentaldoon.in/Photos/hero.webp",
-          "@id": "https://www.vitaldentaldoon.in/#dentist",
-          "url": "https://www.vitaldentaldoon.in/",
-          "telephone": "+91 92868 98353",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Haripuram Colony, 2, GMS Rd, Engineers Enclave, Kanwali",
-            "addressLocality": "Dehradun",
-            "addressRegion": "Uttarakhand",
-            "postalCode": "248171",
-            "addressCountry": "IN"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 30.307907664,
-            "longitude": 78.006083394
+          "@type": "Question",
+          "name": "Does teeth cleaning make teeth weak?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, this is a common myth. Scaling and polishing simply remove harmful hardened tartar and bacteria that destroy the gums. Removing this buildup actually strengthens the tooth's foundation."
           }
         },
         {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Does teeth cleaning make teeth weak?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No, this is a common myth. Scaling and polishing simply remove harmful hardened tartar and bacteria that destroy the gums. Removing this buildup actually strengthens the tooth's foundation."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Why are my gums bleeding?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Bleeding gums are the first sign of Gingivitis, caused by plaque buildup along the gumline. If ignored, it leads to bone loss and loose teeth. A professional cleaning efficiently reverses this."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can a loose adult tooth be saved?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Often, yes. Through treatments like loose teeth splinting, flap surgery to clean deep infected pockets, and rigorous gum care, we can stabilize and save mildly to moderately mobile teeth."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Why are my gums bleeding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bleeding gums are the first sign of Gingivitis, caused by plaque buildup along the gumline. If ignored, it leads to bone loss and loose teeth. A professional cleaning efficiently reverses this."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.vitaldentaldoon.in/"},
-            {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.vitaldentaldoon.in/services.html"},
-            {"@type": "ListItem", "position": 3, "name": "Teeth Cleaning and Gum Care", "item": "https://www.vitaldentaldoon.in/services/teeth-cleaning-gum-care.html"}
-          ]
-        },
-        {
-          "@type": "MedicalProcedure",
-          "name": "Teeth Cleaning and Gum Care",
-          "procedureType": "https://schema.org/TherapeuticProcedure",
-          "howPerformed": "Performed at Vital Dental Care & Implant Center, Dehradun.",
-          "url": "https://www.vitaldentaldoon.in/services/teeth-cleaning-gum-care.html"
+          "@type": "Question",
+          "name": "Can a loose adult tooth be saved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often, yes. Through treatments like loose teeth splinting, flap surgery to clean deep infected pockets, and rigorous gum care, we can stabilize and save mildly to moderately mobile teeth."
+          }
         }
       ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.vitaldentaldoon.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.vitaldentaldoon.in/services.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Teeth Cleaning and Gum Care",
+          "item": "https://www.vitaldentaldoon.in/services/teeth-cleaning-gum-care.html"
+        }
+      ]
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Teeth Cleaning and Gum Care",
+      "procedureType": "https://schema.org/TherapeuticProcedure",
+      "howPerformed": "Performed at Vital Dental Care & Implant Center, Dehradun.",
+      "url": "https://www.vitaldentaldoon.in/services/teeth-cleaning-gum-care.html"
     }
+  ]
+}
     </script>
 </head>
 
@@ -200,8 +213,6 @@
                 </div>
                 <h1>Teeth Cleaning & Gum Treatment in Dehradun</h1>
                 <p class="hero-subcopy">Prevent severe bone loss, instantly cure bleeding gums, and get sparkling clean teeth with advanced periodontal therapies at Vital Dental.</p>
-                <p class="article-meta">Medically reviewed by <a href="../team.html#pragati-singh">Dr. Pragati Singh</a>,
-                   B.D.S., M.D.S. &mdash; Endodontist &nbsp;&middot;&nbsp; Last reviewed <time datetime="2026-12-18">December 2026</time></p>
             </div>
         </section>
 

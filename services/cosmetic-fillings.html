@@ -38,84 +38,97 @@
     <script src="../scripts/app.js" defer></script>
     <script src="../scripts/animations.js?v=4" defer></script>
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "MedicalWebPage",
+      "name": "Cosmetic Dentistry & Restorations in Dehradun",
+      "description": "Premium smile makeovers in Dehradun. Get tooth colored fillings, teeth gap filling, and composite veneers at Vital Dental Care.",
+      "url": "https://www.vitaldentaldoon.in/services/cosmetic-fillings.html"
+    },
+    {
+      "@type": "Dentist",
+      "name": "Vital Dental Care and Implant Center",
+      "image": "https://www.vitaldentaldoon.in/Photos/hero.webp",
+      "@id": "https://www.vitaldentaldoon.in/#dentist",
+      "url": "https://www.vitaldentaldoon.in/",
+      "telephone": "+91 92868 98353",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Haripuram Colony, 2, GMS Rd, Engineers Enclave, Kanwali",
+        "addressLocality": "Dehradun",
+        "addressRegion": "Uttarakhand",
+        "postalCode": "248171",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 30.307907664,
+        "longitude": 78.006083394
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
         {
-          "@type": "MedicalWebPage",
-          "name": "Cosmetic Dentistry & Restorations in Dehradun",
-          "description": "Premium smile makeovers in Dehradun. Get tooth colored fillings, teeth gap filling, and composite veneers at Vital Dental Care.",
-          "url": "https://www.vitaldentaldoon.in/services/cosmetic-fillings.html",
-          "reviewedBy": {"@type": "Person", "@id": "https://www.vitaldentaldoon.in/team.html#pragati-singh", "name": "Dr. Pragati Singh"},
-          "lastReviewed": "2026-12-18"
-        },
-        {
-          "@type": "Dentist",
-          "name": "Vital Dental Care and Implant Center",
-          "image": "https://www.vitaldentaldoon.in/Photos/hero.webp",
-          "@id": "https://www.vitaldentaldoon.in/#dentist",
-          "url": "https://www.vitaldentaldoon.in/",
-          "telephone": "+91 92868 98353",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Haripuram Colony, 2, GMS Rd, Engineers Enclave, Kanwali",
-            "addressLocality": "Dehradun",
-            "addressRegion": "Uttarakhand",
-            "postalCode": "248171",
-            "addressCountry": "IN"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 30.307907664,
-            "longitude": 78.006083394
+          "@type": "Question",
+          "name": "What are tooth colored fillings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tooth colored fillings (composite restorations) are a durable, aesthetic alternative to traditional metallic silver amalgams. They blend seamlessly with your natural tooth, becoming completely invisible to observers."
           }
         },
         {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "What are tooth colored fillings?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Tooth colored fillings (composite restorations) are a durable, aesthetic alternative to traditional metallic silver amalgams. They blend seamlessly with your natural tooth, becoming completely invisible to observers."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can you fix the gaps between my front teeth?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Absolutely. Teeth gap filling (Diastema closure) is expertly handled using direct composite veneers. We bond custom-matched resin to your teeth to close the gap in just one single visit."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How long do direct composite veneers last?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "With proper oral hygiene and regular dental prophylaxis, direct composite veneers usually last between 5 to 7 years before needing a minor polish or touch-up."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Can you fix the gaps between my front teeth?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolutely. Teeth gap filling (Diastema closure) is expertly handled using direct composite veneers. We bond custom-matched resin to your teeth to close the gap in just one single visit."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.vitaldentaldoon.in/"},
-            {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.vitaldentaldoon.in/services.html"},
-            {"@type": "ListItem", "position": 3, "name": "Cosmetic Fillings and Smile Design", "item": "https://www.vitaldentaldoon.in/services/cosmetic-fillings.html"}
-          ]
-        },
-        {
-          "@type": "MedicalProcedure",
-          "name": "Cosmetic Fillings and Smile Design",
-          "procedureType": "https://schema.org/TherapeuticProcedure",
-          "howPerformed": "Performed at Vital Dental Care & Implant Center, Dehradun.",
-          "url": "https://www.vitaldentaldoon.in/services/cosmetic-fillings.html"
+          "@type": "Question",
+          "name": "How long do direct composite veneers last?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With proper oral hygiene and regular dental prophylaxis, direct composite veneers usually last between 5 to 7 years before needing a minor polish or touch-up."
+          }
         }
       ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.vitaldentaldoon.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.vitaldentaldoon.in/services.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cosmetic Fillings and Smile Design",
+          "item": "https://www.vitaldentaldoon.in/services/cosmetic-fillings.html"
+        }
+      ]
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Cosmetic Fillings and Smile Design",
+      "procedureType": "https://schema.org/TherapeuticProcedure",
+      "howPerformed": "Performed at Vital Dental Care & Implant Center, Dehradun.",
+      "url": "https://www.vitaldentaldoon.in/services/cosmetic-fillings.html"
     }
+  ]
+}
     </script>
 </head>
 
@@ -200,8 +213,6 @@
                 </div>
                 <h1>Cosmetic Dentistry & Tooth-Coloured Fillings in Dehradun</h1>
                 <p class="hero-subcopy">Enhance your confidence with seamless tooth-colored fillings, immediate gap closures, and premium dental veneers. Crafting the smile you truly deserve.</p>
-                <p class="article-meta">Medically reviewed by <a href="../team.html#pragati-singh">Dr. Pragati Singh</a>,
-                   B.D.S., M.D.S. &mdash; Endodontist &nbsp;&middot;&nbsp; Last reviewed <time datetime="2026-12-18">December 2026</time></p>
             </div>
         </section>
 

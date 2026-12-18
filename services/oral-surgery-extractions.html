@@ -38,84 +38,97 @@
     <script src="../scripts/app.js" defer></script>
     <script src="../scripts/animations.js?v=4" defer></script>
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "MedicalWebPage",
+      "name": "Oral Surgery & Tooth Extraction in Dehradun",
+      "description": "Safe tooth extraction and painless wisdom tooth removal by top oral surgeon near me at Vital Dental, Dehradun.",
+      "url": "https://www.vitaldentaldoon.in/services/oral-surgery-extractions.html"
+    },
+    {
+      "@type": "Dentist",
+      "name": "Vital Dental Care and Implant Center",
+      "image": "https://www.vitaldentaldoon.in/Photos/hero.webp",
+      "@id": "https://www.vitaldentaldoon.in/#dentist",
+      "url": "https://www.vitaldentaldoon.in/",
+      "telephone": "+91 92868 98353",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Haripuram Colony, 2, GMS Rd, Engineers Enclave, Kanwali",
+        "addressLocality": "Dehradun",
+        "addressRegion": "Uttarakhand",
+        "postalCode": "248171",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 30.307907664,
+        "longitude": 78.006083394
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
         {
-          "@type": "MedicalWebPage",
-          "name": "Oral Surgery & Tooth Extraction in Dehradun",
-          "description": "Safe tooth extraction and painless wisdom tooth removal by top oral surgeon near me at Vital Dental, Dehradun.",
-          "url": "https://www.vitaldentaldoon.in/services/oral-surgery-extractions.html",
-          "reviewedBy": {"@type": "Person", "@id": "https://www.vitaldentaldoon.in/team.html#pragati-singh", "name": "Dr. Pragati Singh"},
-          "lastReviewed": "2026-12-18"
-        },
-        {
-          "@type": "Dentist",
-          "name": "Vital Dental Care and Implant Center",
-          "image": "https://www.vitaldentaldoon.in/Photos/hero.webp",
-          "@id": "https://www.vitaldentaldoon.in/#dentist",
-          "url": "https://www.vitaldentaldoon.in/",
-          "telephone": "+91 92868 98353",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Haripuram Colony, 2, GMS Rd, Engineers Enclave, Kanwali",
-            "addressLocality": "Dehradun",
-            "addressRegion": "Uttarakhand",
-            "postalCode": "248171",
-            "addressCountry": "IN"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 30.307907664,
-            "longitude": 78.006083394
+          "@type": "Question",
+          "name": "Will my tooth extraction be painful?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not at all. Utilizing premium local anesthetics, we ensure the entire area is profoundly numb before starting. You will feel pressure, but absolutely no sharp pain."
           }
         },
         {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Will my tooth extraction be painful?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Not at all. Utilizing premium local anesthetics, we ensure the entire area is profoundly numb before starting. You will feel pressure, but absolutely no sharp pain."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Why is my wisdom tooth causing so much pain?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Wisdom teeth often lack space to erupt properly, becoming impacted against other teeth or trapped under the gums. This leads to intense pressure, swelling, and severe infections."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is dry socket, and do you treat it?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A dry socket occurs when the crucial blood clot dislodges prematurely after an extraction, causing dull throbbing pain. Yes, we provide fast dry socket treatment with medicated dressings for immediate relief."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Why is my wisdom tooth causing so much pain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wisdom teeth often lack space to erupt properly, becoming impacted against other teeth or trapped under the gums. This leads to intense pressure, swelling, and severe infections."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.vitaldentaldoon.in/"},
-            {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.vitaldentaldoon.in/services.html"},
-            {"@type": "ListItem", "position": 3, "name": "Oral Surgery and Extractions", "item": "https://www.vitaldentaldoon.in/services/oral-surgery-extractions.html"}
-          ]
-        },
-        {
-          "@type": "MedicalProcedure",
-          "name": "Oral Surgery and Extractions",
-          "procedureType": "https://schema.org/TherapeuticProcedure",
-          "howPerformed": "Performed at Vital Dental Care & Implant Center, Dehradun.",
-          "url": "https://www.vitaldentaldoon.in/services/oral-surgery-extractions.html"
+          "@type": "Question",
+          "name": "What is dry socket, and do you treat it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A dry socket occurs when the crucial blood clot dislodges prematurely after an extraction, causing dull throbbing pain. Yes, we provide fast dry socket treatment with medicated dressings for immediate relief."
+          }
         }
       ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.vitaldentaldoon.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.vitaldentaldoon.in/services.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Oral Surgery and Extractions",
+          "item": "https://www.vitaldentaldoon.in/services/oral-surgery-extractions.html"
+        }
+      ]
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Oral Surgery and Extractions",
+      "procedureType": "https://schema.org/TherapeuticProcedure",
+      "howPerformed": "Performed at Vital Dental Care & Implant Center, Dehradun.",
+      "url": "https://www.vitaldentaldoon.in/services/oral-surgery-extractions.html"
     }
+  ]
+}
     </script>
 </head>
 
@@ -200,8 +213,6 @@
                 </div>
                 <h1>Wisdom Tooth Removal & Oral Surgery in Dehradun</h1>
                 <p class="hero-subcopy">Advanced surgical care in a profoundly safe and sterile environment. From impacted wisdom teeth to complex cyst removals, experience anxiety-free clinical extraction.</p>
-                <p class="article-meta">Medically reviewed by <a href="../team.html#pragati-singh">Dr. Pragati Singh</a>,
-                   B.D.S., M.D.S. &mdash; Endodontist &nbsp;&middot;&nbsp; Last reviewed <time datetime="2026-12-18">December 2026</time></p>
             </div>
         </section>
 

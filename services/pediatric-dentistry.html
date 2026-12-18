@@ -38,84 +38,97 @@
     <script src="../scripts/app.js" defer></script>
     <script src="../scripts/animations.js?v=4" defer></script>
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "MedicalWebPage",
+      "name": "Expert Pediatric Dentistry in Dehradun",
+      "description": "Child-friendly dental care in Dehradun by Dr. Pragati Singh. Specialized in milk tooth extraction, space maintainers, and kids' cavity treatment.",
+      "url": "https://www.vitaldentaldoon.in/services/pediatric-dentistry.html"
+    },
+    {
+      "@type": "Dentist",
+      "name": "Vital Dental Care and Implant Center",
+      "image": "https://www.vitaldentaldoon.in/Photos/hero.webp",
+      "@id": "https://www.vitaldentaldoon.in/#dentist",
+      "url": "https://www.vitaldentaldoon.in/",
+      "telephone": "+91 92868 98353",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Haripuram Colony, 2, GMS Rd, Engineers Enclave, Kanwali",
+        "addressLocality": "Dehradun",
+        "addressRegion": "Uttarakhand",
+        "postalCode": "248171",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 30.307907664,
+        "longitude": 78.006083394
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
         {
-          "@type": "MedicalWebPage",
-          "name": "Expert Pediatric Dentistry in Dehradun",
-          "description": "Child-friendly dental care in Dehradun by Dr. Pragati Singh. Specialized in milk tooth extraction, space maintainers, and kids' cavity treatment.",
-          "url": "https://www.vitaldentaldoon.in/services/pediatric-dentistry.html",
-          "reviewedBy": {"@type": "Person", "@id": "https://www.vitaldentaldoon.in/team.html#pragati-singh", "name": "Dr. Pragati Singh"},
-          "lastReviewed": "2026-12-18"
-        },
-        {
-          "@type": "Dentist",
-          "name": "Vital Dental Care and Implant Center",
-          "image": "https://www.vitaldentaldoon.in/Photos/hero.webp",
-          "@id": "https://www.vitaldentaldoon.in/#dentist",
-          "url": "https://www.vitaldentaldoon.in/",
-          "telephone": "+91 92868 98353",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Haripuram Colony, 2, GMS Rd, Engineers Enclave, Kanwali",
-            "addressLocality": "Dehradun",
-            "addressRegion": "Uttarakhand",
-            "postalCode": "248171",
-            "addressCountry": "IN"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 30.307907664,
-            "longitude": 78.006083394
+          "@type": "Question",
+          "name": "At what age should my child first visit the dentist?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is recommended that a child visits the pediatric dentist by their first birthday or when the first tooth appears. Early visits help prevent cavities and normalize the dental environment."
           }
         },
         {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "At what age should my child first visit the dentist?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "It is recommended that a child visits the pediatric dentist by their first birthday or when the first tooth appears. Early visits help prevent cavities and normalize the dental environment."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How does Dr. Pragati handle anxious children?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Dr. Pragati takes a gentle, 'tell-show-do' approach. We create a reassuring, fun environment and prioritize making the child comfortable before starting any painless procedures."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What are space maintainers and why are they needed?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "If a milk tooth falls out too early due to decay, a space maintainer holds the gap open so the permanent tooth can erupt correctly without crowding."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "How does Dr. Pragati handle anxious children?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dr. Pragati takes a gentle, 'tell-show-do' approach. We create a reassuring, fun environment and prioritize making the child comfortable before starting any painless procedures."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.vitaldentaldoon.in/"},
-            {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.vitaldentaldoon.in/services.html"},
-            {"@type": "ListItem", "position": 3, "name": "Pediatric Dentistry", "item": "https://www.vitaldentaldoon.in/services/pediatric-dentistry.html"}
-          ]
-        },
-        {
-          "@type": "MedicalProcedure",
-          "name": "Pediatric Dentistry",
-          "procedureType": "https://schema.org/TherapeuticProcedure",
-          "howPerformed": "Performed at Vital Dental Care & Implant Center, Dehradun.",
-          "url": "https://www.vitaldentaldoon.in/services/pediatric-dentistry.html"
+          "@type": "Question",
+          "name": "What are space maintainers and why are they needed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If a milk tooth falls out too early due to decay, a space maintainer holds the gap open so the permanent tooth can erupt correctly without crowding."
+          }
         }
       ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.vitaldentaldoon.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.vitaldentaldoon.in/services.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Pediatric Dentistry",
+          "item": "https://www.vitaldentaldoon.in/services/pediatric-dentistry.html"
+        }
+      ]
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Pediatric Dentistry",
+      "procedureType": "https://schema.org/TherapeuticProcedure",
+      "howPerformed": "Performed at Vital Dental Care & Implant Center, Dehradun.",
+      "url": "https://www.vitaldentaldoon.in/services/pediatric-dentistry.html"
     }
+  ]
+}
     </script>
 </head>
 
@@ -200,8 +213,6 @@
                 </div>
                 <h1>Kids' Dental Care in Dehradun</h1>
                 <p class="hero-subcopy">Gentle, child-friendly dental care to give your little ones a lifetime of healthy smiles. Pain-free treatment in a safe and welcoming environment.</p>
-                <p class="article-meta">Medically reviewed by <a href="../team.html#pragati-singh">Dr. Pragati Singh</a>,
-                   B.D.S., M.D.S. &mdash; Endodontist &nbsp;&middot;&nbsp; Last reviewed <time datetime="2026-12-18">December 2026</time></p>
             </div>
         </section>
 
