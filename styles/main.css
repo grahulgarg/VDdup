@@ -1477,6 +1477,7 @@ img {
     flex-grow: 1;
 }
 
+.info-content h3,
 .info-content h4 {
     font-family: var(--font-body);
     font-size: var(--step--1);
@@ -2161,9 +2162,21 @@ img {
 }
 
 .footer-bottom-container .copyright,
+.footer-bottom-container .footer-legal,
 .footer-bottom-container .credit {
     font-size: 0.875rem;
     color: rgba(246, 243, 236, 0.5);
+}
+
+.footer-legal a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: rgba(246, 243, 236, 0.25);
+}
+
+.footer-legal a:hover {
+    color: rgba(246, 243, 236, 0.85);
 }
 
 /* Back to top button */
@@ -2961,6 +2974,13 @@ html.lenis, html.lenis body {
     letter-spacing: 0.08em;
 }
 
+.stat-label a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
 /* 2. Value Marquee Band */
 .marquee-band {
     background-color: var(--brand);
@@ -3396,77 +3416,8 @@ html.lenis, html.lenis body {
 }
 
 /* ─────────────────────────────────────────────────────────────────────────
-   FINE POLISH LAYER: PRELOADER, PROGRESS BAR, SWEEP HOVER & FOCUS OUTLINES
+   FINE POLISH LAYER: PROGRESS BAR, SWEEP HOVER & FOCUS OUTLINES
    ───────────────────────────────────────────────────────────────────────── */
-
-/* 1. Page Preloader Overlay */
-.preloader {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: var(--bg);
-    z-index: 10000;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-}
-
-.preloader-content {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 1.5rem;
-    text-align: center;
-}
-
-/* the logo mark wipes up into view while the page loads */
-.preloader-mark {
-    width: 72px;
-    height: 72px;
-    object-fit: contain;
-    clip-path: inset(100% 0 0 0);
-    animation: revealMark 1.2s cubic-bezier(0.4, 0, 0.2, 1) forwards;
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .preloader-mark {
-        clip-path: none;
-        animation: none;
-    }
-}
-
-.preloader-wordmark {
-    font-family: var(--font-display);
-    font-size: var(--step-1);
-    color: var(--brand);
-    letter-spacing: 0.05em;
-    opacity: 0;
-    transform: translateY(10px);
-    animation: fadeInUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) 0.3s forwards;
-}
-
-.preloader-counter {
-    font-family: var(--font-body);
-    font-size: var(--step-0);
-    color: var(--ink-soft);
-    font-weight: 500;
-}
-
-@keyframes revealMark {
-    to {
-        clip-path: inset(0 0 0 0);
-    }
-}
-
-@keyframes fadeInUp {
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
 
 
 
@@ -3478,7 +3429,7 @@ html.lenis, html.lenis body {
     width: 100%;
     height: 3px;
     background: transparent;
-    z-index: 10005; /* Above header and preloader */
+    z-index: 10005; /* Above header */
     pointer-events: none;
 }
 

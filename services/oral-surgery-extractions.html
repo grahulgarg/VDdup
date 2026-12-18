@@ -18,101 +18,117 @@
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_IN">
     <meta property="og:url" content="https://www.vitaldentaldoon.in/services/oral-surgery-extractions.html">
-    <meta property="og:image" content="https://www.vitaldentaldoon.in/Photos/clinic/care-adult-lg.webp">
+    <meta property="og:image" content="https://www.vitaldentaldoon.in/Photos/og/care-adult.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="Vital Dental Care">
+    <meta name="twitter:card" content="summary_large_image">
 
     <!-- Fonts preconnect and preload -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Herr+Von+Muellerhoff&family=Inter:wght@400;500;600&display=swap">
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Herr+Von+Muellerhoff&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles/fonts.css?v=1">
 
     <!-- Styles -->
-    <link rel="stylesheet" href="../styles/main.css?v=12">
-    <link rel="stylesheet" href="../styles/vdc-service.css?v=3">
+    <link rel="stylesheet" href="../styles/main.css?v=16">
+    <link rel="stylesheet" href="../styles/vdc-service.css?v=5">
 
     <!-- Scripts (Deferred to prevent render-blocking) -->
-    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script src="/scripts/lenis.min.js" defer></script>
+    <script src="/scripts/gsap.min.js" defer></script>
+    <script src="/scripts/ScrollTrigger.min.js" defer></script>
     <script src="../scripts/app.js" defer></script>
-    <script src="../scripts/animations.js" defer></script>
+    <script src="../scripts/animations.js?v=4" defer></script>
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "MedicalWebPage",
+      "name": "Oral Surgery & Tooth Extraction in Dehradun",
+      "description": "Safe tooth extraction and painless wisdom tooth removal by top oral surgeon near me at Vital Dental, Dehradun.",
+      "url": "https://www.vitaldentaldoon.in/services/oral-surgery-extractions.html"
+    },
+    {
+      "@type": "Dentist",
+      "name": "Vital Dental Care and Implant Center",
+      "image": "https://www.vitaldentaldoon.in/Photos/hero.webp",
+      "@id": "https://www.vitaldentaldoon.in/#dentist",
+      "url": "https://www.vitaldentaldoon.in/",
+      "telephone": "+91 92868 98353",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Haripuram Colony, 2, GMS Rd, Engineers Enclave, Kanwali",
+        "addressLocality": "Dehradun",
+        "addressRegion": "Uttarakhand",
+        "postalCode": "248171",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 30.307907664,
+        "longitude": 78.006083394
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
         {
-          "@type": "MedicalWebPage",
-          "name": "Oral Surgery & Tooth Extraction in Dehradun",
-          "description": "Safe tooth extraction and painless wisdom tooth removal by top oral surgeon near me at Vital Dental, Dehradun.",
-          "url": "https://www.vitaldentaldoon.in/services/oral-surgery-extractions"
-        },
-        {
-          "@type": "Dentist",
-          "name": "Vital Dental Care and Implant Center",
-          "image": "https://www.vitaldentaldoon.in/Photos/hero.webp",
-          "@id": "https://www.vitaldentaldoon.in/",
-          "url": "https://www.vitaldentaldoon.in/",
-          "telephone": "+91 92868 98353",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Haripuram Colony, 2, GMS Rd, Engineers Enclave, Kanwali",
-            "addressLocality": "Dehradun",
-            "addressRegion": "Uttarakhand",
-            "postalCode": "248001",
-            "addressCountry": "IN"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 30.307907664,
-            "longitude": 78.006083394
+          "@type": "Question",
+          "name": "Will my tooth extraction be painful?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not at all. Utilizing premium local anesthetics, we ensure the entire area is profoundly numb before starting. You will feel pressure, but absolutely no sharp pain."
           }
         },
         {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Will my tooth extraction be painful?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Not at all. Utilizing premium local anesthetics, we ensure the entire area is profoundly numb before starting. You will feel pressure, but absolutely no sharp pain."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Why is my wisdom tooth causing so much pain?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Wisdom teeth often lack space to erupt properly, becoming impacted against other teeth or trapped under the gums. This leads to intense pressure, swelling, and severe infections."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is dry socket, and do you treat it?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A dry socket occurs when the crucial blood clot dislodges prematurely after an extraction, causing dull throbbing pain. Yes, we provide fast dry socket treatment with medicated dressings for immediate relief."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Why is my wisdom tooth causing so much pain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wisdom teeth often lack space to erupt properly, becoming impacted against other teeth or trapped under the gums. This leads to intense pressure, swelling, and severe infections."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.vitaldentaldoon.in/"},
-            {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.vitaldentaldoon.in/#services"},
-            {"@type": "ListItem", "position": 3, "name": "Oral Surgery and Extractions", "item": "https://www.vitaldentaldoon.in/services/oral-surgery-extractions.html"}
-          ]
-        },
-        {
-          "@type": "MedicalProcedure",
-          "name": "Oral Surgery and Extractions",
-          "procedureType": "https://schema.org/TherapeuticProcedure",
-          "howPerformed": "Performed at Vital Dental Care & Implant Center, Dehradun.",
-          "url": "https://www.vitaldentaldoon.in/services/oral-surgery-extractions.html"
+          "@type": "Question",
+          "name": "What is dry socket, and do you treat it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A dry socket occurs when the crucial blood clot dislodges prematurely after an extraction, causing dull throbbing pain. Yes, we provide fast dry socket treatment with medicated dressings for immediate relief."
+          }
         }
       ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.vitaldentaldoon.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.vitaldentaldoon.in/services.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Oral Surgery and Extractions",
+          "item": "https://www.vitaldentaldoon.in/services/oral-surgery-extractions.html"
+        }
+      ]
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Oral Surgery and Extractions",
+      "procedureType": "https://schema.org/TherapeuticProcedure",
+      "howPerformed": "Performed at Vital Dental Care & Implant Center, Dehradun.",
+      "url": "https://www.vitaldentaldoon.in/services/oral-surgery-extractions.html"
     }
+  ]
+}
     </script>
 </head>
 
@@ -129,12 +145,12 @@
     <div class="mobile-nav-overlay" aria-hidden="true">
         <div class="mobile-nav-container">
             <ul class="mobile-nav-list">
-                <li><a href="/#services" class="mobile-nav-link">Services</a></li>
+                <li><a href="/services.html" class="mobile-nav-link">Services</a></li>
                 <li><a href="/#about" class="mobile-nav-link">About Us</a></li>
                 <li><a href="../team.html" class="mobile-nav-link">Our Doctors</a></li>
                 <li><a href="/#testimonials" class="mobile-nav-link">Patient Stories</a></li>
                 <li><a href="../blog.html" class="mobile-nav-link">Blog &amp; Insights</a></li>
-                <li><a href="/#contact" class="mobile-nav-link">Contact Us</a></li>
+                <li><a href="/contact.html" class="mobile-nav-link">Contact Us</a></li>
                 <li><a href="../careers.html" class="mobile-nav-link">Careers</a></li>
             </ul>
             <div class="mobile-nav-footer">
@@ -156,9 +172,10 @@
             <nav class="nav">
                 <ul class="nav-list">
                     <li class="nav-item has-dropdown">
-                        <a href="/#services">Services <span class="dropdown-arrow"></span></a>
+                        <a href="/services.html">Services <span class="dropdown-arrow"></span></a>
                         <ul class="dropdown-menu">
                             <li><a href="../services/root-canal-treatment.html">Root Canal Treatment</a></li>
+                            <li><a href="../services/root-canal-retreatment.html">Root Canal Re-treatment</a></li>
                             <li><a href="../services/dental-implants.html">Dental Implants</a></li>
                             <li><a href="../services/orthodontics-and-braces.html">Orthodontics &amp; Braces</a></li>
                             <li><a href="../services/pediatric-dentistry.html">Pediatric Dentistry</a></li>
@@ -166,13 +183,14 @@
                             <li><a href="../services/dental-crowns-dentures.html">Crowns, Bridges &amp; Dentures</a></li>
                             <li><a href="../services/cosmetic-fillings.html">Cosmetic Dentistry</a></li>
                             <li><a href="../services/teeth-cleaning-gum-care.html">Gum Care &amp; Teeth Cleaning</a></li>
+                        <li><a href="/services.html">All treatments &rarr;</a></li>
                         </ul>
                     </li>
                     <li><a href="/#about">About</a></li>
                     <li><a href="../team.html">Doctors</a></li>
                     <li><a href="/#testimonials">Reviews</a></li>
                     <li><a href="../blog.html">Insights</a></li>
-                    <li><a href="/#contact">Contact</a></li>
+                    <li><a href="/contact.html">Contact</a></li>
                     <li><a href="../careers.html">Careers</a></li>
                     <li><a href="https://wa.me/919286898353?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment."
                             class="btn btn-primary magnetic-btn" target="_blank"><span>Book Now</span></a></li>
@@ -191,7 +209,7 @@
         <section class="inner-hero" data-reveal>
             <div class="container">
                 <div class="breadcrumb">
-                    <a href="/">Home</a> &gt; <a href="/#services">Services</a> &gt; Wisdom Tooth Removal & Oral Surgery in Dehradun
+                    <a href="/">Home</a> &gt; <a href="/services.html">Services</a> &gt; Wisdom Tooth Removal & Oral Surgery in Dehradun
                 </div>
                 <h1>Wisdom Tooth Removal & Oral Surgery in Dehradun</h1>
                 <p class="hero-subcopy">Advanced surgical care in a profoundly safe and sterile environment. From impacted wisdom teeth to complex cyst removals, experience anxiety-free clinical extraction.</p>
@@ -201,7 +219,7 @@
         <!-- Main Content Section -->
         <div class="inner-content-wrapper"><div class="container"><div class="inner-article-body" data-reveal>
                 <figure class="svc-media">
-                    <img src="../Photos/clinic/care-adult-lg.webp" alt="Dr. Pragati Singh treating an adult patient at Vital Dental Care, GMS Road, Dehradun" width="1400" height="600" loading="eager">
+                    <img fetchpriority="high" src="../Photos/clinic/care-adult-lg.webp" alt="Dr. Pragati Singh treating an adult patient at Vital Dental Care, GMS Road, Dehradun" width="1400" height="600" loading="eager">
                     <figcaption><b>Extractions, done gently</b><span>Oral surgery at the clinic</span></figcaption>
                 </figure>
 
@@ -235,7 +253,7 @@
                     </div>
                     <div class="detail-card">
                         <h3>Apicectomy</h3>
-                        <p>A highly focused endodontic microsurgery to remove exclusively the infected tip of a tooth's root when standard root canals absolutely cannot heal the massive infection.</p>
+                        <p>A small operation to remove the infected tip of a tooth&rsquo;s root when infection persists after a root canal. Read more about <a href="root-canal-retreatment.html">re-treatment and apicoectomy</a>.</p>
                     </div>
                     <div class="detail-card">
                         <h3>TMJ Relocation (Non-Surgical)</h3>
@@ -319,8 +337,8 @@
                 <div class="svc-local">
                     <p>
                         We provide tooth extractions and oral surgery at <b>Vital Dental Care &amp; Implant Center</b>,
-                        Haripuram Colony, 2 GMS Road, Engineers Enclave, Kanwali,
-                        <b>Dehradun, Uttarakhand 248001</b> &mdash; close to Vasant Vihar, Kamla Palace, Chaman Vihar, Majra and Niranjanpur (<a href="../articles/dental-clinic-near-gms-road.html">how to reach us</a>).
+                        Haripuram Colony, 2, GMS Rd, Engineers Enclave, Kanwali,
+                        <b>Dehradun, Uttarakhand 248171</b> &mdash; close to Vasant Vihar, Kamla Palace, Chaman Vihar, Majra and Niranjanpur (<a href="../articles/dental-clinic-near-gms-road.html">how to reach us</a>).
                     </p>
                     <ul class="svc-local-facts">
                         <li><b>Consulting hours</b><span>Sunday to Friday, 10:00&ndash;14:00 and 16:00&ndash;20:00. Closed Saturday.</span></li>
@@ -330,7 +348,7 @@
                     <p class="svc-local-links">
                         See <a href="../gallery.html">photographs of the clinic</a>,
                         read <a href="/#about">about the practice</a>, or
-                        browse <a href="/#services">our other treatments</a>.
+                        browse <a href="/services.html">our other treatments</a>.
                     </p>
                 </div>
 </div> <!-- closes inner-article-body -->
@@ -414,7 +432,7 @@
                 <p class="footer-address">
                     Haripuram Colony, 2, GMS Rd,<br>
                     Engineers Enclave, Kanwali,<br>
-                    Dehradun, Uttarakhand 248001
+                    Dehradun, Uttarakhand 248171
                 </p>
             </div>
 
@@ -422,13 +440,13 @@
             <div class="footer-column links-col">
                 <h4 class="footer-heading">Quick Links</h4>
                 <ul class="footer-links-list">
-                    <li><a href="/#services">Services</a></li>
+                    <li><a href="/services.html">Services</a></li>
                     <li><a href="/#about">About Us</a></li>
                     <li><a href="../team.html">Our Doctors</a></li>
                     <li><a href="../articles/dental-clinic-near-gms-road.html">How to reach us</a></li>
                     <li><a href="/#testimonials">Reviews</a></li>
                     <li><a href="/#blog">Insights</a></li>
-                    <li><a href="/#contact">Contact</a></li>
+                    <li><a href="/contact.html">Contact</a></li>
                 </ul>
             </div>
 
@@ -437,6 +455,7 @@
                 <h4 class="footer-heading">Services</h4>
                 <ul class="footer-links-list">
                     <li><a href="../services/root-canal-treatment.html">Root Canal Treatment</a></li>
+                    <li><a href="../services/root-canal-retreatment.html">Root Canal Re-treatment</a></li>
                     <li><a href="../services/dental-implants.html">Dental Implants</a></li>
                     <li><a href="../services/orthodontics-and-braces.html">Orthodontics &amp; Braces</a></li>
                     <li><a href="../services/pediatric-dentistry.html">Pediatric Dentistry</a></li>
@@ -444,6 +463,7 @@
                     <li><a href="../services/dental-crowns-dentures.html">Crowns &amp; Dentures</a></li>
                     <li><a href="../services/cosmetic-fillings.html">Cosmetic Dentistry</a></li>
                     <li><a href="../services/teeth-cleaning-gum-care.html">Gum Care &amp; Cleaning</a></li>
+                <li><a href="/services.html">All treatments &rarr;</a></li>
                 </ul>
             </div>
 
@@ -469,7 +489,7 @@
                         </svg>
                     </a>
                     <!-- Google Search / Maps -->
-                    <a href="https://share.google/oRe3X2FofgwzfQlun" target="_blank" aria-label="Google" class="social-icon-link">
+                    <a href="https://share.google/1E5aOGVYuPMQtEQG3" target="_blank" aria-label="Google" class="social-icon-link">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="currentColor" stroke="none"/>
                             <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="currentColor" stroke="none"/>
@@ -496,6 +516,7 @@
         <div class="footer-bottom-bar">
             <div class="container footer-bottom-container">
                 <p class="copyright">&copy; 2026 Vital Dental Care and Implant Center. All rights reserved.</p>
+                <p class="footer-legal"><a href="/privacy-policy.html">Privacy</a> &middot; <a href="/editorial-policy.html">Editorial policy</a> &middot; <a href="/editorial-policy.html#medical-disclaimer">Medical disclaimer</a></p>
                 <p class="credit">Made with ♥ in Dehradun</p>
                 <a href="#top" class="back-to-top" aria-label="Scroll to top">
                     <span class="arrow-up">
@@ -513,8 +534,8 @@
 
         <a href="https://wa.me/919286898353?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment."
         class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
-        <img src="../Photos/whatsapp_logo.webp" alt="WhatsApp" class="whatsapp-icon"
-            style="width: 100%; height: 100%; border-radius: 50%;" width="662" height="664" loading="lazy">
+        <img src="../Photos/small/whatsapp_logo-180.webp" alt="WhatsApp" class="whatsapp-icon"
+            style="width: 100%; height: 100%; border-radius: 50%;" width="180" height="181" loading="lazy">
     </a>
 
     <!-- Accordion Script -->

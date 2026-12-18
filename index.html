@@ -18,27 +18,28 @@
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_IN">
     <meta property="og:url" content="https://www.vitaldentaldoon.in/">
-    <meta property="og:image" content="https://www.vitaldentaldoon.in/Photos/about.webp">
+    <meta property="og:image" content="https://www.vitaldentaldoon.in/Photos/og/about.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="Vital Dental Care">
+    <meta name="twitter:card" content="summary_large_image">
 
     <!-- Fonts preconnect and preload -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Herr+Von+Muellerhoff&family=Inter:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap">
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Herr+Von+Muellerhoff&family=Inter:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles/fonts.css?v=1">
 
     <!-- Styles -->
-    <link rel="stylesheet" href="styles/main.css?v=12">
-    <link rel="stylesheet" href="styles/vdc-hero.css?v=6">
+    <link rel="stylesheet" href="styles/main.css?v=16">
+    <link rel="stylesheet" href="styles/vdc-hero.css?v=9">
     <link rel="stylesheet" href="styles/vdc-about.css?v=7">
 
     <!-- Scripts (Deferred to prevent render-blocking) -->
-    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+    <script src="/scripts/lenis.min.js" defer></script>
+    <script src="/scripts/gsap.min.js" defer></script>
+    <script src="/scripts/ScrollTrigger.min.js" defer></script>
+    <script src="/scripts/three.min.js" defer></script>
     <script src="scripts/app.js" defer></script>
-    <script src="scripts/animations.js" defer></script>
-    <script src="scripts/vdc-hero.js?v=4" defer></script>
+    <script src="scripts/animations.js?v=4" defer></script>
+    <script src="scripts/vdc-hero.js?v=8" defer></script>
 
     <!-- Local SEO Dentist Structured Data -->
     <script type="application/ld+json">
@@ -56,12 +57,13 @@
   "description": "Endodontist-led dental clinic on GMS Road, Kanwali, Dehradun, open Sunday to Friday. Root canal treatment, dental implants, crowns, braces and aligners, children's dentistry and gum care.",
   "telephone": "+919286898353",
   "priceRange": "$$",
+  "currenciesAccepted": "INR",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Haripuram Colony, 2, GMS Rd, Engineers Enclave, Kanwali",
     "addressLocality": "Dehradun",
     "addressRegion": "Uttarakhand",
-    "postalCode": "248001",
+    "postalCode": "248171",
     "addressCountry": "IN"
   },
   "geo": {
@@ -69,7 +71,7 @@
     "latitude": 30.30790766,
     "longitude": 78.00608339
   },
-  "hasMap": "https://share.google/oRe3X2FofgwzfQlun",
+  "hasMap": "https://share.google/1E5aOGVYuPMQtEQG3",
   "areaServed": [
     {
       "@type": "City",
@@ -139,9 +141,118 @@
     "@id": "https://www.vitaldentaldoon.in/team.html#pragati-singh",
     "name": "Dr. Pragati Singh"
   },
+  "employee": [
+    {
+      "@id": "https://www.vitaldentaldoon.in/team.html#pragati-singh"
+    },
+    {
+      "@id": "https://www.vitaldentaldoon.in/team.html#kajol-verma"
+    }
+  ],
   "sameAs": [
-    "https://www.instagram.com/doonvitaldental"
-  ]
+    "https://www.instagram.com/doonvitaldental",
+    "https://share.google/1E5aOGVYuPMQtEQG3"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Dental treatments",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "MedicalProcedure",
+          "name": "Root canal treatment",
+          "url": "https://www.vitaldentaldoon.in/services/root-canal-treatment.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "MedicalProcedure",
+          "name": "Root canal re-treatment",
+          "url": "https://www.vitaldentaldoon.in/services/root-canal-retreatment.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "MedicalProcedure",
+          "name": "Apicoectomy (endodontic surgery)",
+          "url": "https://www.vitaldentaldoon.in/services/root-canal-retreatment.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "MedicalProcedure",
+          "name": "Dental implants",
+          "url": "https://www.vitaldentaldoon.in/services/dental-implants.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "MedicalProcedure",
+          "name": "Crowns, bridges and dentures",
+          "url": "https://www.vitaldentaldoon.in/services/dental-crowns-dentures.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "MedicalProcedure",
+          "name": "Braces and clear aligners",
+          "url": "https://www.vitaldentaldoon.in/services/orthodontics-and-braces.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "MedicalProcedure",
+          "name": "Children's dentistry",
+          "url": "https://www.vitaldentaldoon.in/services/pediatric-dentistry.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "MedicalProcedure",
+          "name": "Teeth cleaning and gum treatment",
+          "url": "https://www.vitaldentaldoon.in/services/teeth-cleaning-gum-care.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "MedicalProcedure",
+          "name": "Tooth extraction and wisdom tooth removal",
+          "url": "https://www.vitaldentaldoon.in/services/oral-surgery-extractions.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "MedicalProcedure",
+          "name": "Cosmetic dentistry and tooth-coloured fillings",
+          "url": "https://www.vitaldentaldoon.in/services/cosmetic-fillings.html"
+        }
+      }
+    ]
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://www.vitaldentaldoon.in/#website",
+  "name": "Vital Dental Care",
+  "alternateName": "Vital Dental Care and Implant Center",
+  "url": "https://www.vitaldentaldoon.in/",
+  "inLanguage": "en-IN",
+  "publisher": {
+    "@id": "https://www.vitaldentaldoon.in/#dentist"
+  }
 }
     </script>
 </head>
@@ -149,15 +260,6 @@
 <body>
     <!-- Accessibility Skip to Content Link -->
     <a href="#main-content" class="skip-to-content">Skip to Main Content</a>
-
-    <!-- Page Preloader -->
-    <div id="preloader" class="preloader" aria-label="Loading page">
-        <div class="preloader-content">
-            <img class="preloader-mark" src="/logo-mark.webp" width="72" height="72" alt="">
-            <div class="preloader-wordmark">Vital Dental</div>
-            <div class="preloader-counter"><span class="preloader-number">0</span>%</div>
-        </div>
-    </div>
 
     <!-- Scroll Progress Indicator -->
     <div class="scroll-progress" aria-hidden="true">
@@ -177,6 +279,7 @@
                         <a href="#services">Services <span class="dropdown-arrow"></span></a>
                         <ul class="dropdown-menu">
                             <li><a href="services/root-canal-treatment.html">Root Canal Treatment</a></li>
+                            <li><a href="services/root-canal-retreatment.html">Root Canal Re-treatment</a></li>
                             <li><a href="services/dental-implants.html">Dental Implants</a></li>
                             <li><a href="services/orthodontics-and-braces.html">Orthodontics &amp; Braces</a></li>
                             <li><a href="services/pediatric-dentistry.html">Pediatric Dentistry</a></li>
@@ -184,6 +287,7 @@
                             <li><a href="services/dental-crowns-dentures.html">Crowns, Bridges &amp; Dentures</a></li>
                             <li><a href="services/cosmetic-fillings.html">Cosmetic Dentistry</a></li>
                             <li><a href="services/teeth-cleaning-gum-care.html">Gum Care &amp; Teeth Cleaning</a></li>
+                        <li><a href="/services.html">All treatments &rarr;</a></li>
                         </ul>
                     </li>
                     <li><a href="#about">About</a></li>
@@ -228,7 +332,13 @@
 
     <main id="main-content">
         <!-- Cinematic Hero Section -->
+        <div class="vdc-pin-spacer">
         <section class="vdc-hero" id="hero" aria-label="Vital Dental Care — Every smile tells a story">
+            <script>
+            /* Hide the hero copy for its entrance animation; if the hero script
+               has not started within 1.2s (slow connection), show it as is. */
+            (function(h){h.classList.add("vdc-prestate");setTimeout(function(){if(!h.dataset.ready){h.classList.remove("vdc-prestate");h.classList.add("vdc-static");}},1200);})(document.currentScript.parentNode);
+            </script>
             <div class="vdc-lattice" aria-hidden="true"></div>
             <div class="vdc-ghost" aria-hidden="true">Dehradun</div>
             <div class="vdc-arcs" aria-hidden="true">
@@ -269,10 +379,10 @@
             <!-- three acts -->
             <div class="vdc-copy">
                 <div class="vdc-act vdc-act-1 live">
-                    <p class="vdc-eyebrow">Dental Care &amp; Implant Center</p>
-                    <h1 class="vdc-h1 vdc-name" aria-label="Vital Dental Care and Implant Center, GMS Road, Kanwali, Dehradun, Uttarakhand">
-                        <span class="vdc-hline" aria-hidden="true"><span class="vdc-hin">Vital Dental Care</span></span>
-                        <span class="vdc-hline vdc-hline-2" aria-hidden="true"><span class="vdc-hin">&amp; Implant Center</span></span>
+                    <h1 class="vdc-h1 vdc-name">
+                        <span class="vdc-eyebrow">Dentist &amp; Endodontist in Dehradun</span>
+                        <span class="vdc-hline"><span class="vdc-hin">Vital Dental Care</span></span>
+                        <span class="vdc-hline vdc-hline-2"><span class="vdc-hin">&amp; Implant Center</span></span>
                     </h1>
 
                     <p class="vdc-address">
@@ -293,9 +403,9 @@
 
                     <div class="vdc-idcard">
                         <a class="vdc-thumbs" href="gallery.html" aria-label="See photos of the clinic">
-                            <span class="vdc-thumb"><img src="Photos/clinic/exterior-sm.webp" width="543" height="700" alt="Vital Dental Care &amp; Implant Center storefront on GMS Road, Dehradun"></span>
-                            <span class="vdc-thumb"><img src="Photos/clinic/operatory-wide-sm.webp" width="700" height="525" alt="Treatment room at Vital Dental Care" loading="lazy"></span>
-                            <span class="vdc-thumb"><img src="Photos/clinic/care-team-sm.webp" width="700" height="525" alt="Dr. Pragati Singh treating a patient" loading="lazy"></span>
+                            <span class="vdc-thumb"><img src="Photos/small/exterior-180.webp" width="180" height="232" alt="Vital Dental Care &amp; Implant Center storefront on GMS Road, Dehradun"></span>
+                            <span class="vdc-thumb"><img src="Photos/small/operatory-wide-180.webp" width="180" height="135" alt="Treatment room at Vital Dental Care" loading="lazy"></span>
+                            <span class="vdc-thumb"><img src="Photos/small/care-team-180.webp" width="180" height="121" alt="Dr. Pragati Singh treating a patient" loading="lazy"></span>
                             <span class="vdc-thumb-more"><i>See the<br>clinic</i></span>
                         </a>
                         <p class="vdc-doctor">
@@ -334,8 +444,8 @@
                             </svg>
                         </a>
                     </div>
-                    <div class="vdc-trust"><span class="stars">★★★★★</span> 5.0 · 200+ Google reviews · 10+ years</div>
-                    <p class="vdc-addr"><b>Vital Dental Care &amp; Implant Center</b><br>Haripuram Colony, GMS Road · Dehradun, Uttarakhand</p>
+                    <div class="vdc-trust"><span class="stars">★★★★★</span> 5.0 · <a href="https://share.google/1E5aOGVYuPMQtEQG3" target="_blank" rel="noopener">253 Google reviews</a> · 10+ years</div>
+                    <p class="vdc-addr"><b>Vital Dental Care &amp; Implant Center</b><br>Haripuram Colony, 2, GMS Rd · Dehradun, Uttarakhand</p>
                 </div>
             </div>
 
@@ -359,6 +469,7 @@
                 <div class="vdc-scroll-cue"><span class="line" aria-hidden="true"></span><span>Scroll</span></div>
             </div>
         </section>
+        </div>
 
         <!-- Stats & Marquee Section -->
         <section class="stats-marquee-section">
@@ -387,7 +498,7 @@
                         <div class="stat-number-wrapper">
                             <span class="stat-number" data-count="4.9">4.9</span><span class="stat-suffix">★</span>
                         </div>
-                        <div class="stat-label">Google Rating</div>
+                        <div class="stat-label"><a href="https://share.google/1E5aOGVYuPMQtEQG3" target="_blank" rel="noopener">Google rating · 253 reviews</a></div>
                     </div>
                 </div>
             </div>
@@ -448,7 +559,7 @@
                                 <a href="services/cosmetic-fillings.html" class="accordion-link">View Full Details &rarr;</a>
                             </div>
                             <div class="accordion-image-wrapper">
-                                <img src="Photos/blog_teeth_whitening.webp" alt="Cosmetic Dentistry" width="1024" height="1024" loading="lazy">
+                                <img src="Photos/small/blog_teeth_whitening-360.webp" alt="Cosmetic Dentistry" width="360" height="360" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -478,7 +589,7 @@
                                 <a href="services/dental-implants.html" class="accordion-link">View Full Details &rarr;</a>
                             </div>
                             <div class="accordion-image-wrapper">
-                                <img src="Photos/I1.webp" alt="Dental Implants" width="722" height="1020" loading="lazy">
+                                <img src="Photos/small/I1-360.webp" alt="Dental Implants" width="360" height="509" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -506,7 +617,7 @@
                                 <a href="services/root-canal-treatment.html" class="accordion-link">View Full Details &rarr;</a>
                             </div>
                             <div class="accordion-image-wrapper">
-                                <img src="Photos/p2.webp" alt="General Care &amp; Root Canal" width="765" height="1020" loading="lazy">
+                                <img src="Photos/small/p2-360.webp" alt="General Care &amp; Root Canal" width="360" height="480" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -537,7 +648,7 @@
                                 <a href="services/orthodontics-and-braces.html" class="accordion-link">View Full Details &rarr;</a>
                             </div>
                             <div class="accordion-image-wrapper">
-                                <img src="Photos/blog_aligners.webp" alt="Orthodontics &amp; Braces" width="1024" height="1024" loading="lazy">
+                                <img src="Photos/small/blog_aligners-360.webp" alt="Orthodontics &amp; Braces" width="360" height="360" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -567,7 +678,7 @@
                                 <a href="services/pediatric-dentistry.html" class="accordion-link">View Full Details &rarr;</a>
                             </div>
                             <div class="accordion-image-wrapper">
-                                <img src="Photos/P1.webp" alt="Pediatric Dentistry" width="765" height="1020" loading="lazy">
+                                <img src="Photos/small/P1-360.webp" alt="Pediatric Dentistry" width="360" height="480" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -595,7 +706,7 @@
                                 <a href="services/teeth-cleaning-gum-care.html" class="accordion-link">View Full Details &rarr;</a>
                             </div>
                             <div class="accordion-image-wrapper">
-                                <img src="Photos/T1.webp" alt="Teeth Cleaning &amp; Gum Care" width="766" height="1020" loading="lazy">
+                                <img src="Photos/small/T1-360.webp" alt="Teeth Cleaning &amp; Gum Care" width="360" height="479" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -624,7 +735,7 @@
                                 <a href="services/oral-surgery-extractions.html" class="accordion-link">View Full Details &rarr;</a>
                             </div>
                             <div class="accordion-image-wrapper">
-                                <img src="Photos/blog_wisdom_tooth.webp" alt="Oral Surgery &amp; Extractions" width="1024" height="1024" loading="lazy">
+                                <img src="Photos/small/blog_wisdom_tooth-360.webp" alt="Oral Surgery &amp; Extractions" width="360" height="360" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -653,7 +764,7 @@
                                 <a href="services/dental-crowns-dentures.html" class="accordion-link">View Full Details &rarr;</a>
                             </div>
                             <div class="accordion-image-wrapper">
-                                <img src="Photos/blog_crowns.webp" alt="Crowns, Bridges &amp; Dentures" width="1024" height="1024" loading="lazy">
+                                <img src="Photos/small/blog_crowns-360.webp" alt="Crowns, Bridges &amp; Dentures" width="360" height="360" loading="lazy">
                             </div>
                         </div>
                     </div>
@@ -676,8 +787,8 @@
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
                                 <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0116 0z"/><circle cx="12" cy="10" r="3"/>
                             </svg>
-                            Haripuram Colony, 2 GMS Road, Engineers Enclave, Kanwali &nbsp;&middot;&nbsp;
-                            <b>Dehradun, Uttarakhand&nbsp;248001</b>
+                            Haripuram Colony, 2, GMS Rd, Engineers Enclave, Kanwali &nbsp;&middot;&nbsp;
+                            <b>Dehradun, Uttarakhand&nbsp;248171</b>
                         </p>
                         <p class="vdc-lede">
                             A calm, purpose-built dental practice on GMS Road, Kanwali &mdash; founded and run by
@@ -806,7 +917,7 @@
                     <div class="vdc-visit-card">
                         <p class="vdc-visit-k">Find us</p>
                         <p class="vdc-visit-v">GMS Road, Kanwali</p>
-                        <p class="vdc-visit-s">Haripuram Colony, 2 GMS Road,<br>Engineers Enclave, Dehradun,<br>Uttarakhand 248001<br>Near Vasant Vihar, Kamla Palace &amp; Majra</p>
+                        <p class="vdc-visit-s">Haripuram Colony, 2, GMS Rd,<br>Engineers Enclave, Kanwali,<br>Dehradun, Uttarakhand 248171<br>Near Vasant Vihar, Kamla Palace &amp; Majra</p>
                     </div>
                     <div class="vdc-visit-card">
                         <p class="vdc-visit-k">Speak to us</p>
@@ -1193,7 +1304,7 @@
                                     </div>
                                     <div class="info-content">
                                         <h3>Location</h3>
-                                        <p><a href="https://share.google/oRe3X2FofgwzfQlun" target="_blank" rel="noopener">Haripuram Colony, 2, GMS Rd, Engineers Enclave, Kanwali, Dehradun, Uttarakhand 248001</a></p>
+                                        <p><a href="https://share.google/1E5aOGVYuPMQtEQG3" target="_blank" rel="noopener">Haripuram Colony, 2, GMS Rd, Engineers Enclave, Kanwali, Dehradun, Uttarakhand 248171</a></p>
                                     </div>
                                 </div>
 
@@ -1468,7 +1579,7 @@
                 <p class="footer-address">
                     Haripuram Colony, 2, GMS Rd,<br>
                     Engineers Enclave, Kanwali,<br>
-                    Dehradun, Uttarakhand 248001
+                    Dehradun, Uttarakhand 248171
                 </p>
             </div>
 
@@ -1476,13 +1587,13 @@
             <div class="footer-column links-col">
                 <h4 class="footer-heading">Quick Links</h4>
                 <ul class="footer-links-list">
-                    <li><a href="/#services">Services</a></li>
+                    <li><a href="/services.html">Services</a></li>
                     <li><a href="/#about">About Us</a></li>
                     <li><a href="team.html">Our Doctors</a></li>
                     <li><a href="articles/dental-clinic-near-gms-road.html">How to reach us</a></li>
                     <li><a href="/#testimonials">Reviews</a></li>
                     <li><a href="/#blog">Insights</a></li>
-                    <li><a href="/#contact">Contact</a></li>
+                    <li><a href="/contact.html">Contact</a></li>
                 </ul>
             </div>
 
@@ -1491,6 +1602,7 @@
                 <h4 class="footer-heading">Services</h4>
                 <ul class="footer-links-list">
                     <li><a href="services/root-canal-treatment.html">Root Canal Treatment</a></li>
+                    <li><a href="services/root-canal-retreatment.html">Root Canal Re-treatment</a></li>
                     <li><a href="services/dental-implants.html">Dental Implants</a></li>
                     <li><a href="services/orthodontics-and-braces.html">Orthodontics &amp; Braces</a></li>
                     <li><a href="services/pediatric-dentistry.html">Pediatric Dentistry</a></li>
@@ -1498,6 +1610,7 @@
                     <li><a href="services/dental-crowns-dentures.html">Crowns &amp; Dentures</a></li>
                     <li><a href="services/cosmetic-fillings.html">Cosmetic Dentistry</a></li>
                     <li><a href="services/teeth-cleaning-gum-care.html">Gum Care &amp; Cleaning</a></li>
+                <li><a href="/services.html">All treatments &rarr;</a></li>
                 </ul>
             </div>
 
@@ -1523,7 +1636,7 @@
                         </svg>
                     </a>
                     <!-- Google Search / Maps -->
-                    <a href="https://share.google/oRe3X2FofgwzfQlun" target="_blank" aria-label="Google" class="social-icon-link">
+                    <a href="https://share.google/1E5aOGVYuPMQtEQG3" target="_blank" aria-label="Google" class="social-icon-link">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="currentColor" stroke="none"/>
                             <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="currentColor" stroke="none"/>
@@ -1550,6 +1663,7 @@
         <div class="footer-bottom-bar">
             <div class="container footer-bottom-container">
                 <p class="copyright">&copy; 2026 Vital Dental Care and Implant Center. All rights reserved.</p>
+                <p class="footer-legal"><a href="/privacy-policy.html">Privacy</a> &middot; <a href="/editorial-policy.html">Editorial policy</a> &middot; <a href="/editorial-policy.html#medical-disclaimer">Medical disclaimer</a></p>
                 <p class="credit">Made with ♥ in Dehradun</p>
                 <a href="#top" class="back-to-top" aria-label="Scroll to top">
                     <span class="arrow-up">
@@ -1567,8 +1681,8 @@
 
     <a href="https://wa.me/919286898353?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment."
         class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
-        <img src="Photos/whatsapp_logo.webp" alt="WhatsApp" class="whatsapp-icon"
-            style="width: 100%; height: 100%; border-radius: 50%;" width="662" height="664" loading="lazy">
+        <img src="Photos/small/whatsapp_logo-180.webp" alt="WhatsApp" class="whatsapp-icon"
+            style="width: 100%; height: 100%; border-radius: 50%;" width="180" height="181" loading="lazy">
     </a>
 
     <!-- Custom Cursor -->

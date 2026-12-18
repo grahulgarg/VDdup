@@ -140,11 +140,21 @@
 }
 .vdc-act{ position:absolute; left:0; top:50%; width:100%; opacity:0; pointer-events:none; }
 .vdc-act.live{ pointer-events:auto; }
+/* The first act is visible before any script runs, so the headline paints
+   at once; on wide screens it is centred the same way vdc-hero.js does. */
+.vdc-act-1{ opacity:1; }
+@media (min-width:861px){ .vdc-act{ transform:translateY(-50%); } }
 
 .vdc-eyebrow{
   display:flex; align-items:center; gap:14px;
   font-size:10px; font-weight:700; letter-spacing:.34em; text-transform:uppercase;
   color:var(--brand); margin-bottom:34px;
+}
+/* the eyebrow sits inside the H1 on the homepage: keep it in the sans face */
+.vdc-h1 .vdc-eyebrow{ font-family:var(--vdc-sans); line-height:16px; }
+@media (max-width:480px){
+  .vdc-h1 .vdc-eyebrow{ letter-spacing:.2em; gap:10px; }
+  .vdc-h1 .vdc-eyebrow::before{ width:24px; }
 }
 .vdc-eyebrow::before{ content:""; width:44px; height:1px; background:var(--accent); flex:none; }
 
@@ -351,7 +361,8 @@
 /* entrance pre-states */
 .vdc-prestate .vdc-act-1 .vdc-address,
 .vdc-prestate .vdc-act-1 .vdc-tagline,
-.vdc-prestate .vdc-act-1 .vdc-idcard{ opacity:0; }
+.vdc-prestate .vdc-act-1 .vdc-idcard,
+.vdc-prestate .vdc-act-1 .vdc-name{ opacity:0; }
 
 /* keep act 1 from crowding on short viewports */
 @media (max-height:780px) and (min-width:861px){
@@ -377,3 +388,6 @@
   .vdc-doctor b{ font-size:17px; }
   .vdc-doctor span{ font-size:8.5px; letter-spacing:.14em; }
 }
+
+/* review-count link in the hero trust line */
+.vdc-trust a{ color:inherit; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px; }

@@ -108,6 +108,29 @@
   font-size:11.5px; font-weight:600; letter-spacing:.1em; text-transform:uppercase;
   color:var(--ink-soft); line-height:1.9;
 }
+.inner-hero .article-meta{ max-width:720px; margin-left:auto; margin-right:auto; }
 .article-meta a{ color:var(--brand); text-decoration:none; border-bottom:1px solid rgba(11,91,83,.3); }
 .article-meta a:hover{ border-bottom-color:var(--brand); }
 .inner-article-body h3{ margin-top:1.8rem; }
+
+/* ---------- treatments overview cards ---------- */
+.svc-grid{
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:1.25rem; margin:2rem 0 3rem;
+}
+.svc-card{
+  display:flex; flex-direction:column; background:var(--surface,#fff);
+  border:1px solid var(--line); border-radius:var(--r-md,20px);
+  padding:1.6rem 1.5rem; text-decoration:none; color:inherit;
+  transition:transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+.svc-card:hover{ transform:translateY(-3px); border-color:rgba(11,91,83,.35); box-shadow:0 20px 40px -28px rgba(11,91,83,.45); }
+.inner-article-body .svc-card h3{ margin:0 0 .6rem; color:var(--brand); font-size:1.35rem; line-height:1.25; }
+.inner-article-body .svc-card p{ font-size:.95rem; line-height:1.6; color:var(--ink-soft); margin:0 0 .75rem; }
+.inner-article-body .svc-card .svc-card-incl{ font-size:.85rem; }
+.svc-card .svc-card-incl b{ color:var(--ink); }
+.svc-card-more{ margin-top:auto; font-family:'Manrope','Inter',sans-serif; font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--brand); }
+
+/* ---------- contact page ---------- */
+.contact-page{ padding-top:clamp(2.5rem,6vh,4rem); }
+.contact-page .booking-title{ font-size:var(--step-2); font-weight:500; line-height:1.2; letter-spacing:0; margin:0 0 2px; }

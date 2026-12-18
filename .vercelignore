@@ -14,3 +14,6 @@ Photos/veneers_demo.png
 Photos/whitening_demo.png
 Photos/whatsapp.svg
 Photos/whatsapp_logo.png
+
+# Internal working documents (audits, notes)
+*.md

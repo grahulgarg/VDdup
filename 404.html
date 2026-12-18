@@ -14,18 +14,16 @@
 
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Herr+Von+Muellerhoff&family=Inter:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles/fonts.css?v=1">
 
     <!-- Styles -->
-    <link rel="stylesheet" href="/styles/main.css?v=12">
+    <link rel="stylesheet" href="/styles/main.css?v=16">
     <link rel="stylesheet" href="/styles/vdc-team.css?v=4">
 
     <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script src="/scripts/lenis.min.js" defer></script>
+    <script src="/scripts/gsap.min.js" defer></script>
+    <script src="/scripts/ScrollTrigger.min.js" defer></script>
     <script src="/scripts/app.js" defer></script>
 
 </head>
@@ -48,9 +46,10 @@
             <nav class="nav">
                 <ul class="nav-list">
                     <li class="nav-item has-dropdown">
-                        <a href="/#services">Services <span class="dropdown-arrow"></span></a>
+                        <a href="/services.html">Services <span class="dropdown-arrow"></span></a>
                         <ul class="dropdown-menu">
                             <li><a href="/services/root-canal-treatment.html">Root Canal Treatment</a></li>
+                            <li><a href="/services/root-canal-retreatment.html">Root Canal Re-treatment</a></li>
                             <li><a href="/services/dental-implants.html">Dental Implants</a></li>
                             <li><a href="/services/orthodontics-and-braces.html">Orthodontics &amp; Braces</a></li>
                             <li><a href="/services/pediatric-dentistry.html">Pediatric Dentistry</a></li>
@@ -58,6 +57,7 @@
                             <li><a href="/services/dental-crowns-dentures.html">Crowns, Bridges &amp; Dentures</a></li>
                             <li><a href="/services/cosmetic-fillings.html">Cosmetic Dentistry</a></li>
                             <li><a href="/services/teeth-cleaning-gum-care.html">Gum Care &amp; Teeth Cleaning</a></li>
+                        <li><a href="/services.html">All treatments &rarr;</a></li>
                         </ul>
                     </li>
                     <li><a href="/#about">About</a></li>
@@ -65,7 +65,7 @@
                     <li><a href="/gallery.html">Gallery</a></li>
                     <li><a href="/#testimonials">Reviews</a></li>
                     <li><a href="/blog.html">Insights</a></li>
-                    <li><a href="/#contact">Contact</a></li>
+                    <li><a href="/contact.html">Contact</a></li>
                     <li><a href="/careers.html">Careers</a></li>
                     <li><a href="https://wa.me/919286898353?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment."
                             class="btn btn-primary magnetic-btn" target="_blank"><span>Book Now</span></a></li>
@@ -81,17 +81,17 @@
         <nav class="mobile-nav">
             <ul class="mobile-nav-list">
                 <li><a href="/" class="mobile-nav-link">Home</a></li>
-                <li><a href="/#services" class="mobile-nav-link">Services</a></li>
+                <li><a href="/services.html" class="mobile-nav-link">Services</a></li>
                 <li><a href="/#about" class="mobile-nav-link">About</a></li>
                 <li><a href="/team.html" class="mobile-nav-link">Our Doctors</a></li>
                 <li><a href="/gallery.html" class="mobile-nav-link">Gallery</a></li>
                 <li><a href="/#testimonials" class="mobile-nav-link">Reviews</a></li>
-                <li><a href="/#contact" class="mobile-nav-link">Contact</a></li>
+                <li><a href="/contact.html" class="mobile-nav-link">Contact</a></li>
                 <li><a href="/careers.html" class="mobile-nav-link">Careers</a></li>
             </ul>
             <div class="mobile-nav-footer">
                 <a href="tel:+919286898353">92868 98353</a>
-                <p>Haripuram Colony, 2 GMS Road, Kanwali, Dehradun</p>
+                <p>Haripuram Colony, 2, GMS Rd, Kanwali, Dehradun</p>
             </div>
         </nav>
     </div>
@@ -106,7 +106,7 @@
                 </p>
                 <ul class="vt-ledger" style="margin-top:28px">
                     <li><b>Home</b><span><a class="vt-link" href="/">Vital Dental Care &amp; Implant Center</a></span></li>
-                    <li><b>Treatments</b><span><a class="vt-link" href="/#services">Root canals, implants, braces and more</a></span></li>
+                    <li><b>Treatments</b><span><a class="vt-link" href="/services.html">Root canals, implants, braces and more</a></span></li>
                     <li><b>Doctors</b><span><a class="vt-link" href="/team.html">Meet the team</a></span></li>
                     <li><b>Find us</b><span><a class="vt-link" href="/articles/dental-clinic-near-gms-road.html">How to reach the clinic on GMS Road</a></span></li>
                     <li><b>Articles</b><span><a class="vt-link" href="/blog.html">Dental questions, answered</a></span></li>
@@ -165,7 +165,7 @@
                 <p class="footer-address">
                     Haripuram Colony, 2, GMS Rd,<br>
                     Engineers Enclave, Kanwali,<br>
-                    Dehradun, Uttarakhand 248001
+                    Dehradun, Uttarakhand 248171
                 </p>
             </div>
 
@@ -173,13 +173,13 @@
             <div class="footer-column links-col">
                 <h4 class="footer-heading">Quick Links</h4>
                 <ul class="footer-links-list">
-                    <li><a href="/#services">Services</a></li>
+                    <li><a href="/services.html">Services</a></li>
                     <li><a href="/#about">About Us</a></li>
                     <li><a href="/team.html">Our Doctors</a></li>
                     <li><a href="/articles/dental-clinic-near-gms-road.html">How to reach us</a></li>
                     <li><a href="/#testimonials">Reviews</a></li>
                     <li><a href="/#blog">Insights</a></li>
-                    <li><a href="/#contact">Contact</a></li>
+                    <li><a href="/contact.html">Contact</a></li>
                 </ul>
             </div>
 
@@ -188,6 +188,7 @@
                 <h4 class="footer-heading">Services</h4>
                 <ul class="footer-links-list">
                     <li><a href="/services/root-canal-treatment.html">Root Canal Treatment</a></li>
+                    <li><a href="/services/root-canal-retreatment.html">Root Canal Re-treatment</a></li>
                     <li><a href="/services/dental-implants.html">Dental Implants</a></li>
                     <li><a href="/services/orthodontics-and-braces.html">Orthodontics &amp; Braces</a></li>
                     <li><a href="/services/pediatric-dentistry.html">Pediatric Dentistry</a></li>
@@ -195,6 +196,7 @@
                     <li><a href="/services/dental-crowns-dentures.html">Crowns &amp; Dentures</a></li>
                     <li><a href="/services/cosmetic-fillings.html">Cosmetic Dentistry</a></li>
                     <li><a href="/services/teeth-cleaning-gum-care.html">Gum Care &amp; Cleaning</a></li>
+                <li><a href="/services.html">All treatments &rarr;</a></li>
                 </ul>
             </div>
 
@@ -220,7 +222,7 @@
                         </svg>
                     </a>
                     <!-- Google Search / Maps -->
-                    <a href="https://share.google/oRe3X2FofgwzfQlun" target="_blank" aria-label="Google" class="social-icon-link">
+                    <a href="https://share.google/1E5aOGVYuPMQtEQG3" target="_blank" aria-label="Google" class="social-icon-link">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="currentColor" stroke="none"/>
                             <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="currentColor" stroke="none"/>
@@ -247,6 +249,7 @@
         <div class="footer-bottom-bar">
             <div class="container footer-bottom-container">
                 <p class="copyright">&copy; 2026 Vital Dental Care and Implant Center. All rights reserved.</p>
+                <p class="footer-legal"><a href="/privacy-policy.html">Privacy</a> &middot; <a href="/editorial-policy.html">Editorial policy</a> &middot; <a href="/editorial-policy.html#medical-disclaimer">Medical disclaimer</a></p>
                 <p class="credit">Made with ♥ in Dehradun</p>
                 <a href="#main-content" class="back-to-top" aria-label="Scroll to top">
                     <span class="arrow-up">
@@ -264,8 +267,8 @@
 
     <a href="https://wa.me/919286898353?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment."
         class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
-        <img src="/Photos/whatsapp_logo.webp" alt="WhatsApp" class="whatsapp-icon"
-            style="width: 100%; height: 100%; border-radius: 50%;" width="662" height="664" loading="lazy">
+        <img src="/Photos/small/whatsapp_logo-180.webp" alt="WhatsApp" class="whatsapp-icon"
+            style="width: 100%; height: 100%; border-radius: 50%;" width="180" height="181" loading="lazy">
     </a>
 
     <!-- Custom Cursor -->

@@ -200,7 +200,8 @@ function initAnimations() {
         function updateClinicOpenStatus() {
             const pill = document.getElementById('open-status-pill');
             if (!pill) return;
-            const now = new Date();
+            // Clinic hours are in India time (UTC+5:30), whatever the visitor's time zone.
+            const now = new Date(Date.now() + (330 + new Date().getTimezoneOffset()) * 60000);
             const day = now.getDay();
             const t = now.getHours() * 100 + now.getMinutes();
             const isOpen = day !== 6 && ((t >= 1000 && t < 1400) || (t >= 1600 && t < 2000));
@@ -385,10 +386,7 @@ function initAnimations() {
             //  SECTION-SPECIFIC ANIMATIONS
             // ══════════════════════════════════════════════════════════════
 
-            // ── Hero Load Sequence & Preloader ───────────────────────────
-            const preloader = document.getElementById('preloader');
-            const preloaderNum = document.querySelector('.preloader-number');
-
+            // ── Hero Load Sequence ───────────────────────────────────────
             const playHeroTimeline = () => {
                 const heroTl = gsap.timeline({ defaults: { ease: "power4.out" } });
                 heroTl
@@ -414,49 +412,7 @@ function initAnimations() {
                 }
             };
 
-            if (preloader && preloaderNum) {
-                // Pause scrolling during preload
-                if (window.lenis) window.lenis.stop();
-
-                const valObj = { value: 0 };
-                const preloaderTl = gsap.timeline({
-                    onComplete: () => {
-                        preloader.style.display = 'none';
-                        if (window.lenis) window.lenis.start();
-                    }
-                });
-
-                preloaderTl
-                    // 1. Count 0 to 100
-                    .to(valObj, {
-                        value: 100,
-                        duration: 0.8,
-                        ease: "none",
-                        onUpdate: () => {
-                            preloaderNum.innerText = Math.floor(valObj.value);
-                        }
-                    })
-                    // 2. Fade out text/svg content
-                    .to('.preloader-content', {
-                        opacity: 0,
-                        y: -30,
-                        duration: 0.3,
-                        ease: "power2.in"
-                    }, "-=0.05")
-                    // 3. Wipe curtain up
-                    .to(preloader, {
-                        yPercent: -100,
-                        duration: 0.5,
-                        ease: "power3.inOut"
-                    }, "-=0.1")
-                    // 4. Trigger hero animations
-                    .add(() => {
-                        playHeroTimeline();
-                    }, "-=0.3");
-            } else {
-                // If preloader is missing, just trigger hero loading immediately
-                playHeroTimeline();
-            }
+            playHeroTimeline();
 
             // ── Card Grid Entrances ──────────────────────────────────────
             document.querySelectorAll('.services-grid, .testimonials-track, .blog-grid, .services-detail-grid').forEach(grid => {
@@ -709,8 +665,6 @@ function initAnimations() {
 
         } else {
             // ── Reduced Motion: Static Fallback ──────────────────────────
-            const preloaderFallback = document.getElementById('preloader');
-            if (preloaderFallback) preloaderFallback.style.display = 'none';
             gsap.set('.h1-line', { yPercent: 0 });
             gsap.set('.draw-underline', { scaleX: 1 });
             gsap.set('.hero-eyebrow, .hero-subcopy, .hero-actions, .hero-trust-row', { opacity: 1, y: 0 });
