@@ -1477,6 +1477,7 @@ img {
     flex-grow: 1;
 }
 
+.info-content h3,
 .info-content h4 {
     font-family: var(--font-body);
     font-size: var(--step--1);
@@ -2161,9 +2162,21 @@ img {
 }
 
 .footer-bottom-container .copyright,
+.footer-bottom-container .footer-legal,
 .footer-bottom-container .credit {
     font-size: 0.875rem;
     color: rgba(246, 243, 236, 0.5);
+}
+
+.footer-legal a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: rgba(246, 243, 236, 0.25);
+}
+
+.footer-legal a:hover {
+    color: rgba(246, 243, 236, 0.85);
 }
 
 /* Back to top button */

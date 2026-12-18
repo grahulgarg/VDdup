@@ -61,8 +61,8 @@ Only change `lastReviewed` when she has actually reviewed the page.
    1200×630, with width/height tags), `og:site_name`, `twitter:card`; the shared
    local assets (`/styles/fonts.css`, `/scripts/lenis.min.js`, `gsap.min.js`,
    `ScrollTrigger.min.js`, copying current `?v=` numbers). No CDN or Google Fonts links.
-2. JSON-LD: `MedicalWebPage` (with `about` → `MedicalProcedure`, `reviewedBy`,
-   `lastReviewed`), `BreadcrumbList`, and `FAQPage` matching the visible FAQ word
+2. JSON-LD: `BreadcrumbList` Home › Treatments (`services.html`) › page; `MedicalWebPage` (with `about` → `MedicalProcedure`, `reviewedBy`,
+   `lastReviewed`), and `FAQPage` matching the visible FAQ word
    for word. Refer to the clinic by its `@id` rather than repeating a full
    `Dentist` block.
 3. Hero: breadcrumb, H1, 2–3 lines of subcopy, the reviewed line, a booking
@@ -109,8 +109,8 @@ When prompted to build a specific page, pull the sub-services strictly from this
 
 ## 6. After building a page
 
-1. Link it from the nav/footer services lists, the homepage services section and
-   (when it exists) the services overview page.
+1. Link it from the nav dropdown and footer services lists, the homepage services
+   section, and add a card to `services.html` (and its ItemList JSON-LD).
 2. Add it to the homepage `hasOfferCatalog` entry for that procedure (`url`).
 3. Add it to `llms.txt`.
 4. Run `python3 tools/update_sitemap.py`.

@@ -200,7 +200,8 @@ function initAnimations() {
         function updateClinicOpenStatus() {
             const pill = document.getElementById('open-status-pill');
             if (!pill) return;
-            const now = new Date();
+            // Clinic hours are in India time (UTC+5:30), whatever the visitor's time zone.
+            const now = new Date(Date.now() + (330 + new Date().getTimezoneOffset()) * 60000);
             const day = now.getDay();
             const t = now.getHours() * 100 + now.getMinutes();
             const isOpen = day !== 6 && ((t >= 1000 && t < 1400) || (t >= 1600 && t < 2000));
