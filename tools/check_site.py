@@ -157,6 +157,9 @@ def main():
         for start in (f'http://{host}/', f'https://{bare}/', f'http://{bare}/'):
             st, hd, _ = fetch(start)
             loc = hd.get('Location') or hd.get('location') or ''
+            if st == 0:
+                notes.append(f'{start} could not be reached from this machine; check it in a browser')
+                continue
             if st not in (301, 307, 308) or not loc.startswith(f'https://{host}'):
                 fail(f'{start} returned {st} {loc!r}, expected one redirect to https://{host}/')
 

@@ -131,3 +131,23 @@ turn protection off for this preview, or run it only after merging (Stage A is l
 - **Then fix properly:** revert the merge commit on GitHub (the pull request page
   has a **Revert** button), or fix forward on the branch and merge again.
 - Undoing one batch only: revert that batch's commit (each batch is a single commit).
+
+## Baseline: live site before merging (checked 18 December 2026)
+
+`python3 tools/check_site.py https://www.vitaldentaldoon.in --live` on the
+current production site:
+
+- All 84 existing pages, links and images load; canonical tags and structured
+  data are fine. `https://vitaldentaldoon.in` redirects correctly to `www`.
+- **Expected to be fixed by Stage A:** `llms.txt` missing; the
+  `X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options` and
+  `Permissions-Policy` headers missing (HSTS is already there).
+- **Expected to be fixed by Stage B:** the 5 new pages return 404.
+- `http://` addresses could not be tested from the checking machine; open
+  `http://vitaldentaldoon.in` in a browser and confirm it lands on
+  `https://www.vitaldentaldoon.in/`.
+
+The Vercel preview could not be checked automatically: it is behind Vercel's
+log-in (Deployment Protection). Either do the visual check while logged in to
+Vercel, or turn off protection for previews in Vercel → Project → Settings →
+Deployment Protection while checking.
