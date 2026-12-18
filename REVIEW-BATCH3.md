@@ -68,7 +68,7 @@ may quote word for word, so the FAQ answers matter most.
 
 ### 5. `articles/best-dentist-dehradun.html`: How to Choose the Best Dentist in Dehradun
 - Says every dentist must hold a B.D.S. and be registered; names the body as the **"Dentists' Registration Tribunal, Uttarakhand"** (copied from the team page). Please confirm the exact name of the body you are registered with.
-- Describes Dr. Kajol Verma as **M.D.S. (Periodontology)**. Please confirm.
+- ~~Describes Dr. Kajol Verma as M.D.S. (Periodontology).~~ Removed: she no longer works at the clinic.
 - Says an M.D.S. is three further years of training.
 
 ### 6. `articles/best-foods-for-teeth.html`: Foods for Stronger Teeth and Healthier Gums

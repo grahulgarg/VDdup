@@ -95,7 +95,7 @@ Owner: **Clinic** = the doctor or staff (needs logins or real-world facts) · **
 
 - [ ] **P1 Clinic:** Confirm the profile is claimed and verified, and that you can sign in to it.
 - [ ] **P1 Clinic:** Make the name exactly the real-world signboard name. Do not add keywords such as "Best Dentist Dehradun" to the name; Google suspends profiles for that.
-- [ ] **P1 Clinic:** Set the primary category to **Dentist**. Add secondary categories that are true: **Endodontist**, **Dental clinic**, **Dental implants periodontist** / **Periodontist** (Dr. Kajol Verma), **Pediatric dentist** only if a pedodontist practises there, **Orthodontist** only if one does.
+- [ ] **P1 Clinic:** Set the primary category to **Dentist**. Add secondary categories that are true: **Endodontist**, **Dental clinic**, **Periodontist** only if a periodontist practises there (Dr. Kajol Verma has left the clinic), **Pediatric dentist** only if a pedodontist practises there, **Orthodontist** only if one does.
 - [ ] **P1 Clinic:** Address, phone (+91 92868 98353), website (`https://www.vitaldentaldoon.in/`) and hours exactly as on the website: Sun–Fri 10:00–14:00 and 16:00–20:00, Saturday closed. Add holiday hours before every festival.
 - [ ] **P1 Clinic:** Add every service with a short description and, where you are comfortable, a price range.
 - [ ] **P1 Clinic:** Write the business description: endodontist-led, GMS Road / Kanwali, open Sundays, the main treatments. 750 characters.

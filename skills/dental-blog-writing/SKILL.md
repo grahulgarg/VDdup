@@ -21,7 +21,6 @@ Copy these exactly. Do not paraphrase the address and do not change the PIN.
 | Hours | Sunday to Friday, 10:00–14:00 and 16:00–20:00. Closed Saturday. |
 | Google profile | `https://share.google/1E5aOGVYuPMQtEQG3` |
 | Lead dentist | Dr. Pragati Singh, B.D.S., M.D.S. — Endodontist. Profile: `../team.html#pragati-singh` |
-| Second dentist | Dr. Kajol Verma. Profile: `../team.html#kajol-verma` |
 
 Treatments Dr. Pragati does include root canal, single-sitting root canal,
 root canal **re-treatment (re-RCT)** and **apicoectomy**.

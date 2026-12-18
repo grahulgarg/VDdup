@@ -16,8 +16,7 @@ Start from an existing page such as `services/root-canal-treatment.html`.
 - **Phone / WhatsApp:** +91 92868 98353
 - **Hours:** Sunday to Friday, 10:00–14:00 and 16:00–20:00. Closed Saturday.
 - **Google profile / map link:** `https://share.google/1E5aOGVYuPMQtEQG3`
-- **Doctors:** Dr. Pragati Singh, B.D.S., M.D.S. — Endodontist (`../team.html#pragati-singh`);
-  Dr. Kajol Verma (`../team.html#kajol-verma`).
+- **Doctors:** Dr. Pragati Singh, B.D.S., M.D.S. — Endodontist (`../team.html#pragati-singh`).
 - **Areas served (for the local box):** Kanwali, GMS Road, Engineers Enclave,
   Vasant Vihar, Kamla Palace, Chaman Vihar, Majra, Niranjanpur.
 - **Tone:** calm, plain, specific. Explain the procedure; do not oversell it.
