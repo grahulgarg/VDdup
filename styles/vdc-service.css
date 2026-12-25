@@ -134,3 +134,31 @@
 /* ---------- contact page ---------- */
 .contact-page{ padding-top:clamp(2.5rem,6vh,4rem); }
 .contact-page .booking-title{ font-size:var(--step-2); font-weight:500; line-height:1.2; letter-spacing:0; margin:0 0 2px; }
+
+/* ---------- prices ---------- */
+.price-table{ width:100%; border-collapse:collapse; margin:1rem 0 2rem; font-size:.97rem; }
+.price-table thead th{
+  text-align:left; font-family:'Manrope','Inter',sans-serif; font-size:11px; font-weight:700;
+  letter-spacing:.14em; text-transform:uppercase; color:var(--ink-soft);
+  padding:0 .25rem .6rem; border-bottom:1.5px solid var(--line);
+}
+.price-table thead th:last-child, .price-table td{ text-align:right; }
+.price-table tbody th, .price-table td{ padding:.85rem .25rem; border-bottom:1px solid var(--line); vertical-align:top; }
+.price-table tbody th{ font-weight:600; color:var(--ink); text-align:left; }
+.price-table tbody th a{ color:inherit; text-decoration:none; border-bottom:1px solid rgba(11,91,83,.25); }
+.price-table tbody th a:hover{ color:var(--brand); border-bottom-color:var(--brand); }
+.price-table td{ white-space:nowrap; font-weight:700; color:var(--brand); font-variant-numeric:tabular-nums; }
+.price-note{ display:block; margin-top:2px; font-weight:400; font-size:.85rem; color:var(--ink-soft); }
+.price-box{
+  margin:2rem 0 2.5rem; padding:1.6rem 1.6rem .6rem; border-radius:var(--r-md,20px);
+  background:var(--surface,#fff); border:1px solid var(--line);
+  box-shadow:0 20px 40px -32px rgba(11,91,83,.45);
+}
+.inner-article-body .price-box h2{ margin-top:0; }
+.price-box .price-table{ margin-bottom:1rem; }
+.price-foot{ font-size:.9rem !important; color:var(--ink-soft); }
+.price-foot a{ color:var(--brand); font-weight:600; }
+@media (max-width:560px){
+  .price-table td{ white-space:normal; min-width:7.5rem; }
+  .price-box{ padding:1.2rem 1.1rem .4rem; }
+}
