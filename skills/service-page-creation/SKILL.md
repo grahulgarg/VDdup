@@ -14,7 +14,7 @@ Start from an existing page such as `services/root-canal-treatment.html`.
 - **Clinic:** Vital Dental Care &amp; Implant Center
 - **Address (exact):** Haripuram Colony, 2, GMS Rd, Engineers Enclave, Kanwali, Dehradun, Uttarakhand 248171
 - **Phone / WhatsApp:** +91 92868 98353
-- **Hours:** Sunday to Friday, 10:00–14:00 and 16:00–20:00. Closed Saturday.
+- **Hours:** Every day (all 7 days), 10:00–14:00 and 16:00–20:00.
 - **Google profile / map link:** `https://share.google/1E5aOGVYuPMQtEQG3`
 - **Doctors:** Dr. Pragati Singh, B.D.S., M.D.S. — Endodontist (`../team.html#pragati-singh`).
 - **Areas served (for the local box):** Kanwali, GMS Road, Engineers Enclave,
