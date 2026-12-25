@@ -66,7 +66,7 @@ Distance from the searcher is a factor no one can change. A person in Rajpur or 
 - [x] Skip link, ARIA labels, reduced-motion support (accessibility helps SEO indirectly)
 
 ### Structured data (schema.org)
-- [x] `Dentist` on the homepage: name, address, geo coordinates, phone, hours (with Saturday closed and a split day), area served (8 neighbourhoods), founder, logo, images, map link, `isAcceptingNewPatients`
+- [x] `Dentist` on the homepage: name, address, geo coordinates, phone, hours (all 7 days, split day; Saturday added 25 Dec 2026), area served (8 neighbourhoods), founder, logo, images, map link, `isAcceptingNewPatients`
 - [x] `MedicalWebPage` + `MedicalProcedure` + `FAQPage` + `BreadcrumbList` on all 8 service pages
 - [x] `BlogPosting` with author, date and publisher on all 71 articles; `FAQPage` + `BreadcrumbList` on 60 of them
 - [x] `AboutPage` + `Person` (with education and credentials) on the team page
@@ -96,7 +96,7 @@ Owner: **Clinic** = the doctor or staff (needs logins or real-world facts) · **
 - [ ] **P1 Clinic:** Confirm the profile is claimed and verified, and that you can sign in to it.
 - [ ] **P1 Clinic:** Make the name exactly the real-world signboard name. Do not add keywords such as "Best Dentist Dehradun" to the name; Google suspends profiles for that.
 - [ ] **P1 Clinic:** Set the primary category to **Dentist**. Add secondary categories that are true: **Endodontist**, **Dental clinic**, **Periodontist** only if a periodontist practises there (Dr. Kajol Verma has left the clinic), **Pediatric dentist** only if a pedodontist practises there, **Orthodontist** only if one does.
-- [ ] **P1 Clinic:** Address, phone (+91 92868 98353), website (`https://www.vitaldentaldoon.in/`) and hours exactly as on the website: Sun–Fri 10:00–14:00 and 16:00–20:00, Saturday closed. Add holiday hours before every festival.
+- [ ] **P1 Clinic:** Address, phone (+91 92868 98353), website (`https://www.vitaldentaldoon.in/`) and hours exactly as on the website: every day, Monday to Sunday, 10:00–14:00 and 16:00–20:00 (Saturday opening added 25 Dec 2026: update the profile). Add holiday hours before every festival.
 - [ ] **P1 Clinic:** Add every service with a short description and, where you are comfortable, a price range.
 - [ ] **P1 Clinic:** Write the business description: endodontist-led, GMS Road / Kanwali, open Sundays, the main treatments. 750 characters.
 - [ ] **P1 Clinic:** Upload at least 30 real photos: signboard by day and night, entrance, reception, each operatory, equipment (X-ray, autoclave), the doctors, team, before/after cases (with consent). Add new photos every month.
